@@ -43,6 +43,18 @@ Related issues: [#321](https://github.com/fortran-lang/fpm/issues/321) [#35](htt
 
 ### Version constraint resolution
 
+Aim of this project is to implement version constraint resolution in the dependency tree of an fpm project.
+
+Libraries:
+
+- [libsolv](https://github.com/openSUSE/libsolv):
+  interface via `iso_c_binding` as separate fpm package
+
+Different version matching syntax available:
+
+- [conda](https://docs.conda.io/projects/conda-build/en/latest/resources/package-spec.html#package-match-specifications)
+- [npm](https://docs.npmjs.com/about-semantic-versioning/)
+
 
 ### Preprocessor support
 
