@@ -24,6 +24,8 @@ Short description: POSIX and Windows API integration for file system and OS oper
 
 Potential related issues:
 [#22](https://github.com/fortran-lang/stdlib/issues/22),
+[#201](https://github.com/fortran-lang/stdlib/issues/201),
+[#220](https://github.com/fortran-lang/stdlib/issues/220),
 [#308](https://github.com/fortran-lang/stdlib/issues/308)
 
 Potential related discussion:
