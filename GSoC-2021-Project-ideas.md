@@ -31,6 +31,9 @@ Potential related issues:
 Potential related discussion:
 [!439](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
+WIP:
+[stdlib_os](https://github.com/MarDiehl/stdlib_os)
+
 ## Fortran Package Manager (fpm)
 
 ### Local package registry
