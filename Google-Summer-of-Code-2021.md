@@ -1,5 +1,3 @@
-# Google Summer of Code 2021
-
 Fortran-lang will be applying as a mentor organization for [Google Summer of Code](https://summerofcode.withgoogle.com/).
 
 Resources:
