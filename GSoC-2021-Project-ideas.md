@@ -18,21 +18,27 @@ Potential related issues:
 [#27](https://github.com/fortran-lang/stdlib/issues/27),
 [#68](https://github.com/fortran-lang/stdlib/issues/68)
 
-### OS integration
+### OS integration: filesystem
 
-Short description: POSIX and Windows API integration for file system and OS operations, subprocesses
+Cross-platform solution for file system operations.
 
-Potential related issues:
-[#22](https://github.com/fortran-lang/stdlib/issues/22),
+Related issues:
 [#201](https://github.com/fortran-lang/stdlib/issues/201),
-[#220](https://github.com/fortran-lang/stdlib/issues/220),
+[#220](https://github.com/fortran-lang/stdlib/issues/220)
+
+WIP implementation: [stdlib_os](https://github.com/MarDiehl/stdlib_os)
+
+
+### OS integration: subprocesses
+
+Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
+
+Related issues:
+[#22](https://github.com/fortran-lang/stdlib/issues/22),
 [#308](https://github.com/fortran-lang/stdlib/issues/308)
 
-Potential related discussion:
-[!439](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
+Discourse discussion: https://fortran-lang.discourse.group/t/ideas-for-command-module/439
 
-WIP:
-[stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
 ## Fortran Package Manager (fpm)
 
