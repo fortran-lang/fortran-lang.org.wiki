@@ -5,26 +5,26 @@
 ### Strings
 
 Related issues: 
-[#69](https://github.com/fortran-lang/stdlib/issues/69),
-[#241](https://github.com/fortran-lang/stdlib/issues/241),
-[#268](https://github.com/fortran-lang/stdlib/issues/268)
+[stdlib#69](https://github.com/fortran-lang/stdlib/issues/69),
+[stdlib#241](https://github.com/fortran-lang/stdlib/issues/241),
+[stdlib#268](https://github.com/fortran-lang/stdlib/issues/268)
 
 WIP:
-[#269](https://github.com/fortran-lang/stdlib/issues/269)
+[stdlib#269](https://github.com/fortran-lang/stdlib/issues/269)
 
 ### Containers
 
 Potential related issues:
-[#27](https://github.com/fortran-lang/stdlib/issues/27),
-[#68](https://github.com/fortran-lang/stdlib/issues/68)
+[stdlib#27](https://github.com/fortran-lang/stdlib/issues/27),
+[stdlib#68](https://github.com/fortran-lang/stdlib/issues/68)
 
 ### OS integration: filesystem
 
 Cross-platform solution for file system operations.
 
 Related issues:
-[#201](https://github.com/fortran-lang/stdlib/issues/201),
-[#220](https://github.com/fortran-lang/stdlib/issues/220)
+[stdlib#201](https://github.com/fortran-lang/stdlib/issues/201),
+[stdlib#220](https://github.com/fortran-lang/stdlib/issues/220)
 
 WIP implementation: [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
@@ -34,17 +34,17 @@ WIP implementation: [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
 
 Related issues:
-[#22](https://github.com/fortran-lang/stdlib/issues/22),
-[#308](https://github.com/fortran-lang/stdlib/issues/308)
+[stdlib#22](https://github.com/fortran-lang/stdlib/issues/22),
+[stdlib#308](https://github.com/fortran-lang/stdlib/issues/308)
 
-Discourse discussion: https://fortran-lang.discourse.group/t/ideas-for-command-module/439
+Discourse thread: https://fortran-lang.discourse.group/t/ideas-for-command-module/439
 
 
 ## Fortran Package Manager (fpm)
 
 ### Local package registry
 
-Related issues: [#321](https://github.com/fortran-lang/fpm/issues/321) [#35](https://github.com/fortran-lang/fpm/issues/35)
+Related issues: [fpm#321](https://github.com/fortran-lang/fpm/issues/321) [#35](https://github.com/fortran-lang/fpm/issues/35)
 
 
 ### Version constraint resolution
@@ -79,9 +79,9 @@ The preprocessor is usually external to fpm and fpm must be able to report usefu
 
 Related issues:
 
-- [#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ *fypp*)
+- [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ *fypp*)
 
-- [#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
+- [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
 
 
 ### Extended Testing Support
@@ -98,9 +98,9 @@ Some features should be implemented directly in fpm, while more elaborated funct
 
 Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
-Related issues: [#179](https://github.com/fortran-lang/fpm/issues/179)
+Related issues: [fpm#179](https://github.com/fortran-lang/fpm/issues/179)
 
-Related discussions: [#328](https://github.com/fortran-lang/fpm/discussions/328)
+Related discussions: [fpm#328](https://github.com/fortran-lang/fpm/discussions/328)
 
 
 ### Source Code Distribution with Foreign Build Systems
@@ -114,7 +114,9 @@ Aim of this project is to enable fpm to create source code distributions of itse
 
 Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
-Related issues: [#69](https://github.com/fortran-lang/fpm/issues/69) [#70](https://github.com/fortran-lang/fpm/issues/70)
+Related issues:
+[fpm#69](https://github.com/fortran-lang/fpm/issues/69),
+[fpm#70](https://github.com/fortran-lang/fpm/issues/70)
 
 
 ### Standard Conformance Suite
