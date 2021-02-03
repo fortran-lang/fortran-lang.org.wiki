@@ -11,6 +11,9 @@
   - [Source Code Distribution with Foreign Build Systems](#source-code-distribution-with-foreign-build-systems)
   - [Standard Conformance Suite](#standard-conformance-suite)
 - [LFortran Compiler](#lfortran)
+- [FORD](#ford)
+  - [Maintenance of the FORD project](#maintenance-of-the-ford-project)
+  - [Use fpm package manifest as project file](#use-fpm-package-manifest-as-project-file)
 
 
 ## Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
@@ -160,4 +163,15 @@ Prior work:
 
 ## [LFortran](https://gitlab.com/lfortran)
 
-## Other
+
+## [FORD](https://github.com/Fortran-FOSS-Programmers/ford)
+
+### Maintenance of the FORD project
+
+- check and organize the issue tracker
+- sort and review pull request
+- ping pull request authors and merge patches
+
+### Use fpm package manifest as project file
+
+- extract meta data from fpm.toml file instead of FORD project file
