@@ -1,6 +1,19 @@
-# GSoC 2021 Project Ideas
+- [Fortran Standard Library (stdlib)](#fortran-standard-library-stdlib)
+  - [Strings](#strings)
+  - [Containers](#containers)
+  - [OS Integration: filesystem](#os-integration-filesystem)
+  - [OS Integration: subprocesses](#os-integration-subprocesses)
+- [Fortran Package Manager (fpm)](#fortran-package-manager-fpm)
+  - [Local package registry](#local-package-registry)
+  - [Version constraint resolution](#version-constraint-resolution)
+  - [Preprocessor support](#preprocessor-support)
+  - [Extended Testing Support](#extended-testing-support)
+  - [Source Code Distribution with Foreign Build Systems](#source-code-distribution-with-foreign-build-systems)
+  - [Standard Conformance Suite](#standard-conformance-suite)
+- [LFortran Compiler](#lfortran)
 
-## Fortran Standard Library (stdlib)
+
+## Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
 ### Strings
 
@@ -9,24 +22,30 @@ Related issues:
 [stdlib#241](https://github.com/fortran-lang/stdlib/issues/241),
 [stdlib#268](https://github.com/fortran-lang/stdlib/issues/268)
 
+Prior work:
+- [iso_varying_string by Rich Townsend](http://www.astro.wisc.edu/~townsend/static.php?ref=iso-varying-string)
+- [iso_varying_string by Brad Richardson](https://gitlab.com/everythingfunctional/iso_varying_string)
+- [ftlString with Python string like API](https://github.com/SCM-NV/ftl/blob/master/src/ftlString.F90)
+
 WIP:
-[stdlib#269](https://github.com/fortran-lang/stdlib/issues/269)
+- [stdlib#269](https://github.com/fortran-lang/stdlib/issues/269): String list
 
 ### Containers
 
 Potential related issues:
-[stdlib#27](https://github.com/fortran-lang/stdlib/issues/27),
-[stdlib#68](https://github.com/fortran-lang/stdlib/issues/68)
+- [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
+- [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
 
 ### OS integration: filesystem
 
 Cross-platform solution for file system operations.
 
 Related issues:
-[stdlib#201](https://github.com/fortran-lang/stdlib/issues/201),
-[stdlib#220](https://github.com/fortran-lang/stdlib/issues/220)
+- [stdlib#201](https://github.com/fortran-lang/stdlib/issues/201): File system operations
+- [stdlib#220](https://github.com/fortran-lang/stdlib/issues/220): API for file system operations, directory manipulation
 
-WIP implementation: [stdlib_os](https://github.com/MarDiehl/stdlib_os)
+WIP implementation:
+- [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
 
 ### OS integration: subprocesses
@@ -34,17 +53,26 @@ WIP implementation: [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
 
 Related issues:
-[stdlib#22](https://github.com/fortran-lang/stdlib/issues/22),
-[stdlib#308](https://github.com/fortran-lang/stdlib/issues/308)
+- [stdlib#22](https://github.com/fortran-lang/stdlib/issues/22): Interface to POSIX I/O API
+- [stdlib#308](https://github.com/fortran-lang/stdlib/issues/308): Subprocesses and Multiprocessing
 
-Discourse thread: https://fortran-lang.discourse.group/t/ideas-for-command-module/439
+Discourse thread:
+- [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
 
-## Fortran Package Manager (fpm)
+## Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
 
 ### Local package registry
 
-Related issues: [fpm#321](https://github.com/fortran-lang/fpm/issues/321) [#35](https://github.com/fortran-lang/fpm/issues/35)
+Provide the infrastructure to support a (local) package registry with fpm for managing dependencies.
+
+- define the manifest syntax to use dependencies from a registry
+- implement support for looking up and loading a (local) registry
+- allow fpm to manage a local registry by fetching it from a remote registry
+
+Related issues:
+- [fpm#321](https://github.com/fortran-lang/fpm/issues/321): Implement support for a local registry
+- [fpm#35](https://github.com/fortran-lang/fpm/issues/35): Full package registry
 
 
 ### Version constraint resolution
@@ -60,6 +88,7 @@ Different version matching syntax available:
 
 - [conda](https://docs.conda.io/projects/conda-build/en/latest/resources/package-spec.html#package-match-specifications)
 - [npm](https://docs.npmjs.com/about-semantic-versioning/)
+- [cargo](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)
 
 
 ### Preprocessor support
@@ -67,20 +96,18 @@ Different version matching syntax available:
 Support for preprocessors which are not built-in to the compiler should be provided by fpm.
 A manifest syntax should be developed and implemented as additional (optional) step in the fpm build backend.
 
-The package manifest preferably allows:
+The package manifest preferably allows to:
 
-- to quickly select established preprocessors (fypp, fpp, ...)
-- to define preprocessor variables in a preprocessor independent way
-- to define a custom preprocessor
-- to select the file suffixes to be preprocessed
+- quickly select established preprocessors (fypp, fpp, ...)
+- define preprocessor variables in a preprocessor independent way
+- define a custom preprocessor
+- select the file suffixes to be preprocessed
 
 Selection of preprocessing should happen on per project basis, *i.e.* multiple preprocessors might be required.
 The preprocessor is usually external to fpm and fpm must be able to report useful errors for missing preprocessors.
 
 Related issues:
-
 - [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ *fypp*)
-
 - [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
 
 
@@ -98,9 +125,11 @@ Some features should be implemented directly in fpm, while more elaborated funct
 
 Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
-Related issues: [fpm#179](https://github.com/fortran-lang/fpm/issues/179)
+Related issues:
+- [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
 
-Related discussions: [fpm#328](https://github.com/fortran-lang/fpm/discussions/328)
+Related discussions:
+- [fpm#328](https://github.com/fortran-lang/fpm/discussions/328): Example which requires external data
 
 
 ### Source Code Distribution with Foreign Build Systems
@@ -115,12 +144,20 @@ Aim of this project is to enable fpm to create source code distributions of itse
 Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 Related issues:
-[fpm#69](https://github.com/fortran-lang/fpm/issues/69),
-[fpm#70](https://github.com/fortran-lang/fpm/issues/70)
+- [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
+- [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
 
 
 ### Standard Conformance Suite
 
-## LFortran
+Aim is to provide an fpm package or a functionality in fpm to check for standard conformance of a compiler.
+
+Prior work:
+- [fortran-compiler-tests](https://github.com/nncarlson/fortran-compiler-tests)
+- [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
+- [Defunct](https://github.com/sourceryinstitute/Defunct)
+
+
+## [LFortran](https://gitlab.com/lfortran)
 
 ## Other
