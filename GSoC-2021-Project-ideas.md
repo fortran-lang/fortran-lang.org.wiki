@@ -7,6 +7,7 @@
   - [Local package registry](#local-package-registry)
   - [Version constraint resolution](#version-constraint-resolution)
   - [Preprocessor support](#preprocessor-support)
+  - [Handling compiler arguments](#handling-compiler-arguments)
   - [Extended Testing Support](#extended-testing-support)
   - [Source Code Distribution with Foreign Build Systems](#source-code-distribution-with-foreign-build-systems)
   - [Standard Conformance Suite](#standard-conformance-suite)
@@ -20,24 +21,32 @@
 
 ### Strings
 
-Related issues: 
-[stdlib#69](https://github.com/fortran-lang/stdlib/issues/69),
-[stdlib#241](https://github.com/fortran-lang/stdlib/issues/241),
-[stdlib#268](https://github.com/fortran-lang/stdlib/issues/268)
+Related issues:
+- [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69): String handling routines
+- [stdlib#241](https://github.com/fortran-lang/stdlib/issues/241): Include a `split` function (202X feature)
+- [stdlib#268](https://github.com/fortran-lang/stdlib/issues/268): Proposal for lists of strings
 
 Prior work:
-- [iso_varying_string by Rich Townsend](http://www.astro.wisc.edu/~townsend/static.php?ref=iso-varying-string)
-- [iso_varying_string by Brad Richardson](https://gitlab.com/everythingfunctional/iso_varying_string)
-- [ftlString with Python string like API](https://github.com/SCM-NV/ftl/blob/master/src/ftlString.F90)
+- iso_varying_string (functional string handling)
+  - implementation by [Rich Townsend](http://www.astro.wisc.edu/~townsend/static.php?ref=iso-varying-string)
+  - implementation by [Brad Richardson](https://gitlab.com/everythingfunctional/iso_varying_string)
+  - implementation by [J.L. Schonfelder](https://cyber.dabamos.de/programming/modernfortran/iso_vsta.f95)
+- [ftlString](https://github.com/SCM-NV/ftl/blob/master/src/ftlString.F90) with Python string like API
+- [StringiFor](https://github.com/szaghi/StringiFor) object-oriented string manipulation
+- [M_strings](https://github.com/urbanjost/M_strings) procedural / functional string manipulation
+- and more, see [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69)
 
 WIP:
-- [stdlib#269](https://github.com/fortran-lang/stdlib/issues/269): String list
+- [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
+- [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
+
 
 ### Containers
 
 Potential related issues:
 - [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
 - [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
+
 
 ### OS integration: filesystem
 
@@ -92,6 +101,18 @@ Different version matching syntax available:
 - [conda](https://docs.conda.io/projects/conda-build/en/latest/resources/package-spec.html#package-match-specifications)
 - [npm](https://docs.npmjs.com/about-semantic-versioning/)
 - [cargo](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)
+
+
+### Handling compiler arguments
+
+Add support for custom compile profiles.
+Define manifest syntax for declaring different build profiles (potentially for different compilers).
+Compiler arguments divided in project-wide compile arguments, inherited link arguments and global compile arguments (maybe more variants needed?).
+
+Related issues:
+- [fpm#112](https://github.com/fortran-lang/fpm/issues/112): Thread about managing flags
+- [fpm#223](https://github.com/fortran-lang/fpm/issues/223): Compiler support and recognizion
+- [fpm#350](https://github.com/fortran-lang/fpm/issues/350): Proposal for manifest syntax
 
 
 ### Preprocessor support
