@@ -47,6 +47,7 @@ Potential related issues:
 - [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
 - [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
 
+Mentors: Arjen Markus (@arjenmarkus)
 
 ### OS integration: filesystem
 
@@ -114,6 +115,7 @@ Related issues:
 - [fpm#223](https://github.com/fortran-lang/fpm/issues/223): Compiler support and recognizion
 - [fpm#350](https://github.com/fortran-lang/fpm/issues/350): Proposal for manifest syntax
 
+Mentors: Laurence Kedward (@lkedward), Ondrej Certik (@certik), Brad Richardson (@everythingfunctional)
 
 ### Preprocessor support
 
@@ -135,6 +137,8 @@ Related issues:
 - [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
 
 
+Mentors: Laurence Kedward (@lkedward)
+
 ### Extended Testing Support
 
 Aim of this project is it to create a manifest specification to provide defaults to executable targets in fpm projects.
@@ -147,7 +151,7 @@ Information can be passed as environment variables, command line arguments or as
 
 Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as offical fortran-lang fpm package.
 
-Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)), Brad Richardson (@everythingfunctional)
 
 Related issues:
 - [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
@@ -157,6 +161,8 @@ Related discussions:
 
 
 ### Source Code Distribution with Foreign Build Systems
+
+
 
 Aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
 
@@ -181,6 +187,7 @@ Prior work:
 - [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
 - [Defunct](https://github.com/sourceryinstitute/Defunct)
 
+Mentors: Damian Rouson (@rouson), Arjen Markus (@arjenmarkus)
 
 ## [LFortran](https://gitlab.com/lfortran)
 
