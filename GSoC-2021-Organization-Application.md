@@ -35,16 +35,23 @@
 before?**
 *[Yes or No]*
 
+No.
+
 **Which years did your org participate in GSoC?**
 *[Checkboxes; only available if Yes on previous question]*
+
+N/A
 
 **Refer an organization (optional)?**
 *[No more than 500 characters; Is there an organization new to GSoC that you would like to refer to the program for 2021? Feel free to add a few words about why they'd be a good fit.]*
 
+N/A
 
 **If your org has applied for GSoC before but not been accepted, select the
 years:**
 *[Checkboxes]*
+
+N/A
 
 **Provide a reference (optional)**
 *[No more than 500 characters; If you are a new organization to GSoC, is there a
