@@ -115,3 +115,31 @@ No.
 
 **Anything else we should know (optional)?**
 *[No more than 500 characters]*
+
+
+
+# Profile
+
+## Descriptions
+
+These descriptions will be displayed on the organization list page (Short Description) and on your organization's page (Long Description). [More details](https://developers.google.com/open-source/gsoc/help/org-profile#descriptions).
+
+The Long Description may include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).
+
+**Short Description**
+*[Up to 180 characters]*
+
+**Long Description**
+*[Up to 2000 characters]*
+
+## Proposals
+
+Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include [limited Markdown](https://developers.google.com/open-source/gsoc/help/markdown).
+
+Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization. You can also use these to designate "sub-organizations" if you are an umbrella organization. 
+
+**Application Instructions**
+*[No more than 1500 characters]*
+
+**Proposal Tags**
+*[Up to 10 tags]*
