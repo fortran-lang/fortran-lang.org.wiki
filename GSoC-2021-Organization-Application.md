@@ -31,7 +31,7 @@
 **How will you keep students involved with your community after GSoC?**
 *[No more than 1000 characters]*
 
-**Has your org been accepted as a mentoring org in Google Summer of Code
+**Has your org been accepted as a mentor org in Google Summer of Code
 before?**
 *[Yes or No]*
 
