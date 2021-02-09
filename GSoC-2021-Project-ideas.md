@@ -40,6 +40,7 @@ WIP:
 - [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
 - [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
 
+Mentors: Brad Richardson (@everythingfunctional)
 
 ### Containers
 
@@ -199,6 +200,8 @@ Mentors: Damian Rouson (@rouson), Arjen Markus (@arjenmarkus)
 - check and organize the issue tracker
 - sort and review pull request
 - ping pull request authors and merge patches
+
+Mentors: Brad Richardson (@everythingfunctional)
 
 ### Use fpm package manifest as project file
 
