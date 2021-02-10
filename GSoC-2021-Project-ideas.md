@@ -40,7 +40,8 @@ WIP:
 - [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
 - [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
 
-Mentors: Brad Richardson (@everythingfunctional)
+Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
+
 
 ### Containers
 
@@ -48,7 +49,8 @@ Potential related issues:
 - [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
 - [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
 
-Mentors: Arjen Markus (@arjenmarkus)
+Mentors: Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
+
 
 ### OS integration: filesystem
 
@@ -116,7 +118,10 @@ Related issues:
 - [fpm#223](https://github.com/fortran-lang/fpm/issues/223): Compiler support and recognizion
 - [fpm#350](https://github.com/fortran-lang/fpm/issues/350): Proposal for manifest syntax
 
-Mentors: Laurence Kedward (@lkedward), Ondrej Certik (@certik), Brad Richardson (@everythingfunctional)
+Mentors:
+Laurence Kedward ([@lkedward](https://github.com/lkedward)),
+Ondrej Certik ([@certik](https://github.com/certik)),
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
 ### Preprocessor support
 
@@ -137,8 +142,8 @@ Related issues:
 - [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ *fypp*)
 - [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
 
+Mentors: Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
-Mentors: Laurence Kedward (@lkedward)
 
 ### Extended Testing Support
 
@@ -152,7 +157,9 @@ Information can be passed as environment variables, command line arguments or as
 
 Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as offical fortran-lang fpm package.
 
-Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)), Brad Richardson (@everythingfunctional)
+Mentors:
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
 Related issues:
 - [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
@@ -162,8 +169,6 @@ Related discussions:
 
 
 ### Source Code Distribution with Foreign Build Systems
-
-
 
 Aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
 
@@ -188,7 +193,10 @@ Prior work:
 - [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
 - [Defunct](https://github.com/sourceryinstitute/Defunct)
 
-Mentors: Damian Rouson (@rouson), Arjen Markus (@arjenmarkus)
+Mentors:
+Damian Rouson ([@rouson](https://github.com/rouson)),
+Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
+
 
 ## [LFortran](https://gitlab.com/lfortran)
 
@@ -201,8 +209,10 @@ Mentors: Damian Rouson (@rouson), Arjen Markus (@arjenmarkus)
 - sort and review pull request
 - ping pull request authors and merge patches
 
-Mentors: Brad Richardson (@everythingfunctional)
+Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
 ### Use fpm package manifest as project file
 
 - extract meta data from fpm.toml file instead of FORD project file
+
+Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
