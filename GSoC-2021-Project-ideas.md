@@ -1,8 +1,3 @@
-- [Fortran Standard Library (stdlib)](#fortran-standard-library-stdlib)
-  - [Strings](#strings)
-  - [Containers](#containers)
-  - [OS Integration: filesystem](#os-integration-filesystem)
-  - [OS Integration: subprocesses](#os-integration-subprocesses)
 - [Fortran Package Manager (fpm)](#fortran-package-manager-fpm)
   - [Local package registry](#local-package-registry)
   - [Version constraint resolution](#version-constraint-resolution)
@@ -11,69 +6,15 @@
   - [Extended Testing Support](#extended-testing-support)
   - [Source Code Distribution with Foreign Build Systems](#source-code-distribution-with-foreign-build-systems)
   - [Standard Conformance Suite](#standard-conformance-suite)
+- [Fortran Standard Library (stdlib)](#fortran-standard-library-stdlib)
+  - [Strings](#strings)
+  - [Containers](#containers)
+  - [OS Integration: filesystem](#os-integration-filesystem)
+  - [OS Integration: subprocesses](#os-integration-subprocesses)
 - [LFortran Compiler](#lfortran)
 - [FORD](#ford)
   - [Maintenance of the FORD project](#maintenance-of-the-ford-project)
   - [Use fpm package manifest as project file](#use-fpm-package-manifest-as-project-file)
-
-
-## Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
-
-### Strings
-
-Related issues:
-- [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69): String handling routines
-- [stdlib#241](https://github.com/fortran-lang/stdlib/issues/241): Include a `split` function (202X feature)
-- [stdlib#268](https://github.com/fortran-lang/stdlib/issues/268): Proposal for lists of strings
-
-Prior work:
-- iso_varying_string (functional string handling)
-  - implementation by [Rich Townsend](http://www.astro.wisc.edu/~townsend/static.php?ref=iso-varying-string)
-  - implementation by [Brad Richardson](https://gitlab.com/everythingfunctional/iso_varying_string)
-  - implementation by [J.L. Schonfelder](https://cyber.dabamos.de/programming/modernfortran/iso_vsta.f95)
-- [ftlString](https://github.com/SCM-NV/ftl/blob/master/src/ftlString.F90) with Python string like API
-- [StringiFor](https://github.com/szaghi/StringiFor) object-oriented string manipulation
-- [M_strings](https://github.com/urbanjost/M_strings) procedural / functional string manipulation
-- and more, see [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69)
-
-WIP:
-- [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
-- [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
-
-Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
-
-
-### Containers
-
-Potential related issues:
-- [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
-- [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
-
-Mentors: Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
-
-
-### OS integration: filesystem
-
-Cross-platform solution for file system operations.
-
-Related issues:
-- [stdlib#201](https://github.com/fortran-lang/stdlib/issues/201): File system operations
-- [stdlib#220](https://github.com/fortran-lang/stdlib/issues/220): API for file system operations, directory manipulation
-
-WIP implementation:
-- [stdlib_os](https://github.com/MarDiehl/stdlib_os)
-
-
-### OS integration: subprocesses
-
-Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
-
-Related issues:
-- [stdlib#22](https://github.com/fortran-lang/stdlib/issues/22): Interface to POSIX I/O API
-- [stdlib#308](https://github.com/fortran-lang/stdlib/issues/308): Subprocesses and Multiprocessing
-
-Discourse thread:
-- [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
 
 ## Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
@@ -198,6 +139,65 @@ Prior work:
 Mentors:
 Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
+
+
+## Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
+
+### Strings
+
+Related issues:
+- [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69): String handling routines
+- [stdlib#241](https://github.com/fortran-lang/stdlib/issues/241): Include a `split` function (202X feature)
+- [stdlib#268](https://github.com/fortran-lang/stdlib/issues/268): Proposal for lists of strings
+
+Prior work:
+- iso_varying_string (functional string handling)
+  - implementation by [Rich Townsend](http://www.astro.wisc.edu/~townsend/static.php?ref=iso-varying-string)
+  - implementation by [Brad Richardson](https://gitlab.com/everythingfunctional/iso_varying_string)
+  - implementation by [J.L. Schonfelder](https://cyber.dabamos.de/programming/modernfortran/iso_vsta.f95)
+- [ftlString](https://github.com/SCM-NV/ftl/blob/master/src/ftlString.F90) with Python string like API
+- [StringiFor](https://github.com/szaghi/StringiFor) object-oriented string manipulation
+- [M_strings](https://github.com/urbanjost/M_strings) procedural / functional string manipulation
+- and more, see [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69)
+
+WIP:
+- [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
+- [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
+
+Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
+
+
+### Containers
+
+Potential related issues:
+- [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
+- [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
+
+Mentors: Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
+
+
+### OS integration: filesystem
+
+Cross-platform solution for file system operations.
+
+Related issues:
+- [stdlib#201](https://github.com/fortran-lang/stdlib/issues/201): File system operations
+- [stdlib#220](https://github.com/fortran-lang/stdlib/issues/220): API for file system operations, directory manipulation
+
+WIP implementation:
+- [stdlib_os](https://github.com/MarDiehl/stdlib_os)
+
+
+### OS integration: subprocesses
+
+Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
+
+Related issues:
+- [stdlib#22](https://github.com/fortran-lang/stdlib/issues/22): Interface to POSIX I/O API
+- [stdlib#308](https://github.com/fortran-lang/stdlib/issues/308): Subprocesses and Multiprocessing
+
+Discourse thread:
+- [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
 
 ## [LFortran](https://gitlab.com/lfortran)
