@@ -90,6 +90,8 @@ Related issues:
 - [fpm#321](https://github.com/fortran-lang/fpm/issues/321): Implement support for a local registry
 - [fpm#35](https://github.com/fortran-lang/fpm/issues/35): Full package registry
 
+Mentors:
+Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
 ### Version constraint resolution
 
