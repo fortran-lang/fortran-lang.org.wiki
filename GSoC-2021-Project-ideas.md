@@ -1,3 +1,20 @@
+# Introduction 
+Welcome to the Fortran-Lang ideas page for students applying for Google Summer of Code (GSoC).
+If you are student interested in applying for GSoC, see the
+[Student instructions](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Student-instructions)
+page for more information.
+
+The list here is based on priorities identified by Fortran-Lang contributors and should inform students
+as to the state and direction of each project. If you are interested in an idea on this page, please
+contact us on our [Discourse](https://fortran-lang.discourse.group/c/gsoc-2021/11)
+to ask any questions you have and get the latest information about the project idea. Make sure you have
+read the existing discussion(s) in any linked issues.
+
+The project ideas on this page are grouped by parent repository; make sure you have familiarised yourself
+with each repository before exploring the ideas here.
+
+# Contents
+
 - [Fortran Package Manager (fpm)](#fortran-package-manager-fpm)
   - [Local package registry](#local-package-registry)
   - [Version constraint resolution](#version-constraint-resolution)
@@ -17,9 +34,9 @@
   - [Use fpm package manifest as project file](#use-fpm-package-manifest-as-project-file)
 
 
-## Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
+# Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
 
-### Local package registry
+## Local package registry
 
 Provide the infrastructure to support a (local) package registry with fpm for managing dependencies.
 
@@ -34,7 +51,7 @@ Related issues:
 Mentors:
 Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
-### Version constraint resolution
+## Version constraint resolution
 
 Aim of this project is to implement version constraint resolution in the dependency tree of an fpm project.
 
@@ -50,7 +67,7 @@ Different version matching syntax available:
 - [cargo](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)
 
 
-### Handling compiler arguments
+## Handling compiler arguments
 
 Add support for custom compile profiles.
 Define manifest syntax for declaring different build profiles (potentially for different compilers).
@@ -66,7 +83,7 @@ Laurence Kedward ([@lkedward](https://github.com/lkedward)),
 Ondrej Certik ([@certik](https://github.com/certik)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
-### Preprocessor support
+## Preprocessor support
 
 Support for preprocessors which are not built-in to the compiler should be provided by fpm.
 A manifest syntax should be developed and implemented as additional (optional) step in the fpm build backend.
@@ -88,7 +105,7 @@ Related issues:
 Mentors: Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
 
-### Extended Testing Support
+## Extended Testing Support
 
 Aim of this project is it to create a manifest specification to provide defaults to executable targets in fpm projects.
 Information can be passed as environment variables, command line arguments or as runner.
@@ -111,7 +128,7 @@ Related discussions:
 - [fpm#328](https://github.com/fortran-lang/fpm/discussions/328): Example which requires external data
 
 
-### Source Code Distribution with Foreign Build Systems
+## Source Code Distribution with Foreign Build Systems
 
 Aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
 
@@ -127,7 +144,7 @@ Related issues:
 - [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
 
 
-### Standard Conformance Suite
+## Standard Conformance Suite
 
 Aim is to provide an fpm package or a functionality in fpm to check for standard conformance of a compiler.
 
@@ -141,9 +158,9 @@ Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
 
 
-## Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
+# Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
-### Strings
+## Strings
 
 Related issues:
 - [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69): String handling routines
@@ -167,7 +184,7 @@ WIP:
 Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
 
-### Containers
+## Containers
 
 Fortran offers all the ingredients needed for building a library of abstract data types, such as linked lists, heaps or binary trees. There is quite a lot of material available already, but the aim of this project is to provide a standardised implementation that can be used "off the shelf". Some requirements: storage of arbitrary types of data, flexible API, so that all common uses are covered, open to further expansion.
 
@@ -178,7 +195,7 @@ Potential related issues:
 Mentors: Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
 
 
-### OS integration: filesystem
+## OS integration: filesystem
 
 Cross-platform solution for file system operations.
 
@@ -190,7 +207,7 @@ WIP implementation:
 - [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
 
-### OS integration: subprocesses
+## OS integration: subprocesses
 
 Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
 
@@ -202,12 +219,12 @@ Discourse thread:
 - [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
 
-## [LFortran](https://gitlab.com/lfortran)
+# [LFortran](https://gitlab.com/lfortran)
 
 
-## [FORD](https://github.com/Fortran-FOSS-Programmers/ford)
+# [FORD](https://github.com/Fortran-FOSS-Programmers/ford)
 
-### Maintenance of the FORD project
+## Maintenance of the FORD project
 
 - check and organize the issue tracker
 - sort and review pull request
@@ -215,7 +232,7 @@ Discourse thread:
 
 Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
-### Use fpm package manifest as project file
+## Use fpm package manifest as project file
 
 - extract meta data from fpm.toml file instead of FORD project file
 
