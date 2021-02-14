@@ -61,14 +61,19 @@ Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
 ## Version constraint resolution
 
-Aim of this project is to implement version constraint resolution in the dependency tree of an fpm project.
+The current decentralised package system in *fpm* allows dependencies to be fetched via a git repository url. As part of this, a git tag or commit can be given to require a specific version of a dependency. There is however no way of specifying version compatibility requirements (_e.g._ `>= 1.0.0, <2.0.0`) and no way to resolve many such requirements across a dependency tree.
 
-Libraries:
+This project idea will require:
+
+- Defining a manifest syntax for version compatibility matching
+- Implementing support in *fpm* for solving a set of version compatibility constraints
+
+A possible approach will be to to interface with an existing satisfiability solver such as:
 
 - [libsolv](https://github.com/openSUSE/libsolv):
   interface via `iso_c_binding` as separate fpm package
 
-Different version matching syntax available:
+__See also:__ existing options for version matching syntax:
 
 - [conda](https://docs.conda.io/projects/conda-build/en/latest/resources/package-spec.html#package-match-specifications)
 - [npm](https://docs.npmjs.com/about-semantic-versioning/)
