@@ -82,9 +82,21 @@ __See also:__ existing options for version matching syntax:
 
 ## Handling compiler arguments
 
-Add support for custom compile profiles.
-Define manifest syntax for declaring different build profiles (potentially for different compilers).
-Compiler arguments divided in project-wide compile arguments, inherited link arguments and global compile arguments (maybe more variants needed?).
+*fpm* currently has limited support for specifying the command line arguments supplied to the compiler and linker.
+This is an important functionality when compiling Fortran and C code and is a high-priority item for *fpm*.
+Once implemented this functionality also paves the way for supporting features such as *OpenMP* and *MPI*.
+
+Compiler argument handling must account for:
+
+- Different compilers (_e.g._ `gfortran`, `ifort`)
+- Different build profiles (_e.g._ `release`, `debug`, `custom`)
+- Different argument types (_e.g._ link-time, local-project, project-wide, ...)
+
+This project idea will require:
+
+- Implementing manifest syntax for abstracting common compiler options (_e.g._ `fast-math`)
+- Implementing manifest syntax for manually specifying compiler flags for different build profiles / different compilers
+- Implementing logic for how compiler arguments propagate between dependencies
 
 Related issues:
 - [fpm#112](https://github.com/fortran-lang/fpm/issues/112): Thread about managing flags
