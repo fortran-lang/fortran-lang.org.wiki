@@ -32,6 +32,7 @@ with each repository before exploring the ideas here.
 - [FORD](#ford)
   - [Maintenance of the FORD project](#maintenance-of-the-ford-project)
   - [Use fpm package manifest as project file](#use-fpm-package-manifest-as-project-file)
+- [Submitting your own idea](#submitting-your-own-idea)
 
 
 # Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
@@ -237,3 +238,11 @@ Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingf
 - extract meta data from fpm.toml file instead of FORD project file
 
 Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+
+
+# Submitting your own idea
+
+You are welcome to apply with your own idea if there is something not on this page that you are interested in and that you think would be a good addition to one of the repositories listed here.
+
+As with the ideas listed here, please discuss your novel idea with us on our [Discourse](https://fortran-lang.discourse.group/c/gsoc-2021/11) before making your application. 
+This allows us to give feedback on the suitability of your idea as a Fortran-Lang GSoC project and identify potential mentors.
