@@ -39,17 +39,24 @@ with each repository before exploring the ideas here.
 
 ## Local package registry
 
-Provide the infrastructure to support a (local) package registry with fpm for managing dependencies.
+*fpm* currently supports decentralised package dependencies whereby dependencies are specified without a central registry.
+A long-term goal for Fortran-Lang is to host a community-supported registry of *fpm* packages and for *fpm* to support interfacing with this and other registries to simplify dependency management.
 
-- define the manifest syntax to use dependencies from a registry
-- implement support for looking up and loading a (local) registry
-- allow fpm to manage a local registry by fetching it from a remote registry
+This project idea aims to acomplish a major step towards a central package registry by implementing support in *fpm* for a locally-hosted package registry.
+In particular, this project idea will entail:
 
-Related issues:
+- Defining the manifest syntax to use dependencies from a registry
+- Implementing support for looking up and loading a (local) registry
+- Allowing *fpm* to manage a local registry by fetching it from a remote registry
+
+__Related issues:__
 - [fpm#321](https://github.com/fortran-lang/fpm/issues/321): Implement support for a local registry
 - [fpm#35](https://github.com/fortran-lang/fpm/issues/35): Full package registry
 
-Mentors:
+__See also:__
+- [fpm-registry](https://github.com/fortran-lang/fpm-registry): Prototype central registry
+
+__Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
 ## Version constraint resolution
