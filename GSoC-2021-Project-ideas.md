@@ -55,6 +55,7 @@ __Related issues:__
 
 __See also:__
 - [fpm-registry](https://github.com/fortran-lang/fpm-registry): Prototype central registry
+- [avpkg](https://github.com/brocolis/avpkg): fpm app for listing packages in fpm-registry
 
 __Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/lkedward))
