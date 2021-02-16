@@ -99,41 +99,40 @@ This project idea will require:
 - Implementing manifest syntax for manually specifying compiler flags for different build profiles / different compilers
 - Implementing logic for how compiler arguments propagate between dependencies
 
-Related issues:
+__Related issues:__
 - [fpm#112](https://github.com/fortran-lang/fpm/issues/112): Thread about managing flags
 - [fpm#223](https://github.com/fortran-lang/fpm/issues/223): Compiler support and recognizion
 - [fpm#350](https://github.com/fortran-lang/fpm/issues/350): Proposal for manifest syntax
 
-Mentors:
+__Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
 Ondrej Certik ([@certik](https://github.com/certik)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
 ## Preprocessor support
 
-Support for preprocessors which are not built-in to the compiler should be provided by fpm.
-A manifest syntax should be developed and implemented as additional (optional) step in the fpm build backend.
+Adding support for both built-in compiler preprocessors and external third-party preprocessors is important for *fpm* due to the additional flexibility they provide when building complex packages.
+In particular, the Fortran-lang [stdlib](https://github.com/fortran-lang/stdlib) project exploits the powerful [fypp](https://github.com/aradi/fypp) preprocessor for code generation and it is intended that stdlib will eventually be compatible as an *fpm* package.
 
-The package manifest preferably allows to:
+This project idea will require:
 
-- quickly select established preprocessors (fypp, fpp, ...)
-- define preprocessor variables in a preprocessor independent way
-- define a custom preprocessor
-- select the file suffixes to be preprocessed
+- Implementing a manifest syntax for defining preprocessor variables in a preprocessor-independent manner
+- Passing defined preprocessor variables to built-in preprocessors if necessary
+- Defining a manifest syntax for specifying a third-party preprocessor and the corresponding file suffixes
+- Modifying *fpm* to optionally invoke a third-party preprocessor before compiling sources
 
-Selection of preprocessing should happen on per project basis, *i.e.* multiple preprocessors might be required.
-The preprocessor is usually external to fpm and fpm must be able to report useful errors for missing preprocessors.
+Third-party preprocessors should be specified on a per-project basis, _i.e._ multiple preprocessors might be required, and *fpm* should be able to report useful errors for missing third-party preprocessors.
 
-Related issues:
+__Related issues:__
 - [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ *fypp*)
 - [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
 
-Mentors: Laurence Kedward ([@lkedward](https://github.com/lkedward))
+__Mentors:__ Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
 
 ## Extended Testing Support
 
-Aim of this project is it to create a manifest specification to provide defaults to executable targets in fpm projects.
+The aim of this project is it to create a manifest specification to provide defaults to executable targets in fpm projects.
 Information can be passed as environment variables, command line arguments or as runner.
 
 - programs should have a way to find resources of which the relative position within the project source directory is known
@@ -143,43 +142,41 @@ Information can be passed as environment variables, command line arguments or as
 
 Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as offical fortran-lang fpm package.
 
-Mentors:
+__Related issues:__
+- [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
+
+__Related discussions:__
+- [fpm#328](https://github.com/fortran-lang/fpm/discussions/328): Example which requires external data
+
+__Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
-Related issues:
-- [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
-
-Related discussions:
-- [fpm#328](https://github.com/fortran-lang/fpm/discussions/328): Example which requires external data
-
-
 ## Source Code Distribution with Foreign Build Systems
 
-Aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
+The aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
 
 - allow fpm to generate source code distributions with non-fpm build systems
 - generated source code distribution should allow to build fpm project without fpm, git or internet access
 - potential third-party build systems are CMake and meson
 - allows easier distribution and packaging of fpm via various packaging ecosystems
 
-Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
-
-Related issues:
+__Related issues:__
 - [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
 - [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
 
+__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Standard Conformance Suite
 
 Aim is to provide an fpm package or a functionality in fpm to check for standard conformance of a compiler.
 
-Prior work:
+__Prior work:__
 - [fortran-compiler-tests](https://github.com/nncarlson/fortran-compiler-tests)
 - [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
 - [Defunct](https://github.com/sourceryinstitute/Defunct)
 
-Mentors:
+__Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
 
@@ -188,12 +185,12 @@ Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
 
 ## Strings
 
-Related issues:
+__Related issues:__
 - [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69): String handling routines
 - [stdlib#241](https://github.com/fortran-lang/stdlib/issues/241): Include a `split` function (202X feature)
 - [stdlib#268](https://github.com/fortran-lang/stdlib/issues/268): Proposal for lists of strings
 
-Prior work:
+__Prior work:__
 - iso_varying_string (functional string handling)
   - implementation by [Rich Townsend](http://www.astro.wisc.edu/~townsend/static.php?ref=iso-varying-string)
   - implementation by [Brad Richardson](https://gitlab.com/everythingfunctional/iso_varying_string)
@@ -203,33 +200,33 @@ Prior work:
 - [M_strings](https://github.com/urbanjost/M_strings) procedural / functional string manipulation
 - and more, see [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69)
 
-WIP:
+__WIP:__
 - [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
 - [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
 
-Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)), Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+__Mentors:__ Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)), Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 
 ## Containers
 
 Fortran offers all the ingredients needed for building a library of abstract data types, such as linked lists, heaps or binary trees. There is quite a lot of material available already, but the aim of this project is to provide a standardised implementation that can be used "off the shelf". Some requirements: storage of arbitrary types of data, flexible API, so that all common uses are covered, open to further expansion.
 
-Potential related issues:
+__Potential related issues:__
 - [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
 - [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
 
-Mentors: Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
+__Mentors:__ Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
 
 
 ## OS integration: filesystem
 
 Cross-platform solution for file system operations.
 
-Related issues:
+__Related issues:__
 - [stdlib#201](https://github.com/fortran-lang/stdlib/issues/201): File system operations
 - [stdlib#220](https://github.com/fortran-lang/stdlib/issues/220): API for file system operations, directory manipulation
 
-WIP implementation:
+__WIP implementation:__
 - [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
 __Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
@@ -238,11 +235,11 @@ __Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
 
-Related issues:
+__Related issues:__
 - [stdlib#22](https://github.com/fortran-lang/stdlib/issues/22): Interface to POSIX I/O API
 - [stdlib#308](https://github.com/fortran-lang/stdlib/issues/308): Subprocesses and Multiprocessing
 
-Discourse thread:
+__Discourse thread:__
 - [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
 __Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
@@ -258,13 +255,13 @@ __Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 - sort and review pull request
 - ping pull request authors and merge patches
 
-Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
+__Mentors:__ Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
 ## Use fpm package manifest as project file
 
 - extract meta data from fpm.toml file instead of FORD project file
 
-Mentors: Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 
 # Submitting your own idea
