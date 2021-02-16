@@ -55,10 +55,10 @@ __Related issues:__
 
 __See also:__
 - [fpm-registry](https://github.com/fortran-lang/fpm-registry): Prototype central registry
-- [avpkg](https://github.com/brocolis/avpkg): fpm app for listing packages in fpm-registry
+- [fpm-search](https://github.com/brocolis/fpm-search): fpm app for searching the registry for fpm packages
 
 __Mentors:__
-Laurence Kedward ([@lkedward](https://github.com/lkedward))
+Laurence Kedward ([@lkedward](https://github.com/lkedward)), Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Version constraint resolution
 
@@ -207,7 +207,7 @@ WIP:
 - [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
 - [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
 
-Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
+Mentors: Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)), Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 
 ## Containers
@@ -232,6 +232,7 @@ Related issues:
 WIP implementation:
 - [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
+__Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## OS integration: subprocesses
 
@@ -244,6 +245,7 @@ Related issues:
 Discourse thread:
 - [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
+__Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 # [LFortran](https://gitlab.com/lfortran)
 
