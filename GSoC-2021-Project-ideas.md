@@ -58,7 +58,8 @@ __See also:__
 - [fpm-search](https://github.com/brocolis/fpm-search): fpm app for searching the registry for fpm packages
 
 __Mentors:__
-Laurence Kedward ([@lkedward](https://github.com/lkedward)), Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+Laurence Kedward ([@lkedward](https://github.com/lkedward)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Version constraint resolution
 
@@ -80,6 +81,9 @@ __See also:__ existing options for version matching syntax:
 - [npm](https://docs.npmjs.com/about-semantic-versioning/)
 - [cargo](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)
 
+__Mentors:__
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Handling compiler arguments
 
@@ -127,8 +131,9 @@ __Related issues:__
 - [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ *fypp*)
 - [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
 
-__Mentors:__ Laurence Kedward ([@lkedward](https://github.com/lkedward))
-
+__Mentors:__ 
+Laurence Kedward ([@lkedward](https://github.com/lkedward)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Extended Testing Support
 
@@ -165,7 +170,9 @@ __Related issues:__
 - [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
 - [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
 
-__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+__Mentors:__ 
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
+Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
 ## Standard Conformance Suite
 
@@ -186,7 +193,6 @@ __Prior work:__
 __Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
-
 
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
@@ -211,8 +217,9 @@ __WIP:__
 - [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
 - [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
 
-__Mentors:__ Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)), Milan Curcic ([@milancurcic](https://github.com/milancurcic))
-
+__Mentors:__ 
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Containers
 
@@ -222,8 +229,9 @@ __Potential related issues:__
 - [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
 - [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
 
-__Mentors:__ Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
-
+__Mentors:__
+Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## OS integration: filesystem
 
@@ -236,7 +244,9 @@ __Related issues:__
 __WIP implementation:__
 - [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
-__Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+__Mentors__:
+Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
+Marshall Ward ([@marshallward](https://github.com/marshallward))
 
 ## OS integration: subprocesses
 
@@ -249,27 +259,32 @@ __Related issues:__
 __Discourse thread:__
 - [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
-__Mentors__: Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+__Mentors:__
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 # [LFortran](https://gitlab.com/lfortran)
 
 
-# [FORD](https://github.com/Fortran-FOSS-Programmers/ford)
+# Tokenizers, parsers, and documentation generators
 
-## Maintenance of the FORD project
+## Maintenance of the [FORD](https://github.com/Fortran-FOSS-Programmers/ford) project
 
 - check and organize the issue tracker
 - sort and review pull request
 - ping pull request authors and merge patches
 
-__Mentors:__ Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
+__Mentors:__
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
-## Use fpm package manifest as project file
+## Use fpm package manifest as [FORD](https://github.com/Fortran-FOSS-Programmers/ford) project file
 
 - extract meta data from fpm.toml file instead of FORD project file
 
-__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
-
+__Mentors:__
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
 # Submitting your own idea
 
