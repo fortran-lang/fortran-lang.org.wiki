@@ -3,9 +3,22 @@
 **Why does your org want to participate in Google Summer of Code?**
 *[No more than 1000 characters]*
 
-Fortran is a major language in high performance computing (HPC) community, for example roughly half the codes at HPC supercomputers (based on CPU hours) are written in Fortran [1]. Fortran-lang is a young open source community, formed in late 2019, with the goal to unite Fortran programmers around the world and provide modern infrastructure for the language. It is growing fast both in terms of projects and the number and activity of contributors. Participating in GSoC would provide a unique opportunity for students to engage in Fortran-lang at an early stage when paths forward are not yet paved and there is significant flexibility to how the projects can evolve. It would also allow the students to work closely with the core developers of Fortran-lang, established scientists, Fortran book authors, and members of the ISO Fortran Standards Committee. Fortran is a mature technology that excels at high-performance and parallel computing for science and engineering, however it lacks modern tooling and a rich ecosystem of packages that are common in recent languages. By contributing to Fortran-lang projects, students will work directly to improve the Fortran user experience and the ecosystem of tools and libraries, and help improve Fortran as a whole.
+Fortran is a mature technology that excels at high-performance and parallel  
+computing for science and engineering, however it lacks modern tooling and a
+rich ecosystem of packages that are common in recent languages. Fortran-lang is
+a young open source community, formed in late 2019, with the goal to unite  
+Fortran programmers around the world and provide modern infrastructure for the
+language. It is growing fast both in terms of projects and the number and     
+activity of contributors. Participating in GSoC would provide a unique
+opportunity for students to engage in Fortran-lang at an early stage when paths
+forward are not yet paved and there is significant flexibility to how the
+projects can evolve. It would also allow the students to work closely with the
+core developers of Fortran-lang, established scientists, Fortran book authors,
+and members of the ISO Fortran Standards Committee. By contributing to 
+Fortran-lang projects, students will work directly to improve the Fortran user
+experience and the ecosystem of tools and libraries, and help improve Fortran as
+a whole.
 
-[1] XXXXX
 
 **What would your org consider to be a successful summer?**
 *[No more than 500 characters; New contributors, new features completed, more code written, better being able to guide new developers into open source world, etc.]*
