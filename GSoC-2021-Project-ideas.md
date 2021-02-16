@@ -169,7 +169,14 @@ __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Standard Conformance Suite
 
-Aim is to provide an fpm package or a functionality in fpm to check for standard conformance of a compiler.
+Fortran compilers' support for ISO Fortran standards generally lag the publication of the standard by
+several years or longer.  Fortran consultants Ian Chivers and Jane Sleightholme periodically publish
+a [paper](https://dl.acm.org/doi/10.1145/3432987.3432991) containing a table detailing the standard
+features supported by 10 compilers.  Gathering the tabulated data requires a considerablle amount of
+effort on the part of the authors and the compiler developers.  The chosen venue for publishing the 
+table also puts it behind a paywall: access requires a subscription to ACM SIGPLAN Fortran Forum.
+The project will automate the  generation of the table and empower the community to contribute to
+by submitting small tests to an open-source conformance test suite.
 
 __Prior work:__
 - [fortran-compiler-tests](https://github.com/nncarlson/fortran-compiler-tests)
