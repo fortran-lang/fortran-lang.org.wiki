@@ -226,6 +226,8 @@ Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 Fortran offers all the ingredients needed for building a library of abstract data types, such as linked lists, heaps or binary trees. There is quite a lot of material available already, but the aim of this project is to provide a standardised implementation that can be used "off the shelf". Some requirements: storage of arbitrary types of data, flexible API, so that all common uses are covered, open to further expansion.
 
+Implementing a whole library would be very ambitious indeed and given the historical focus of Fortran on performance, it may be more appropriate to restrict this project to one particular type, for instance a linked list, and examine a number of implementations and their performance characteristics. This would include: timing under various usage scenarios, memory use (amount and fragmentation), possibly other aspects.
+
 __Potential related issues:__
 - [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
 - [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
