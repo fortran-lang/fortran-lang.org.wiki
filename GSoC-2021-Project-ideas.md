@@ -28,8 +28,9 @@ with each repository before exploring the ideas here.
   - [Containers](#containers)
   - [OS Integration: filesystem](#os-integration-filesystem)
   - [OS Integration: subprocesses](#os-integration-subprocesses)
-- [LFortran Compiler](#lfortran)
-- [FORD](#ford)
+- [Parsing and Tokenization](#parsing-and-tokenization)
+  - [Roundtrip Parser](#roundtrip-parser)
+- [Documentation tools](#documentation-tools)
   - [Maintenance of the FORD project](#maintenance-of-the-ford-project)
   - [Use fpm package manifest as project file](#use-fpm-package-manifest-as-project-file)
 - [Submitting your own idea](#submitting-your-own-idea)
@@ -262,11 +263,22 @@ __Discourse thread:__
 __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+Marshall Ward ([@marshallward](https://github.com/marshallward))
 
-# [LFortran](https://gitlab.com/lfortran)
+# Parsing and Tokenization
 
+## Roundtrip Parser
 
-# Tokenizers, parsers, and documentation generators
+Modify one of the following Fortran parsers as a roundtrip parser, which can recreate the original source code by fully capturing formatting data (case-sensitive variable names, whitespace, comments, etc.) alongside the syntactically essential content.
+
+- [LFortran](https://lfortran.org/)
+- [Flint](https://github.com/marshallward/flint/)
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik)),
+Marshall Ward ([@marshallward](https://github.com/marshallward))
+
+# Documentation tools
 
 ## Maintenance of the [FORD](https://github.com/Fortran-FOSS-Programmers/ford) project
 
