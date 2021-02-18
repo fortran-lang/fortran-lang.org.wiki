@@ -270,7 +270,7 @@ Marshall Ward ([@marshallward](https://github.com/marshallward))
 
 # LFortran
 
-Feel free to propose any project idea that you like, for example by browsing open issues:
+Feel free to propose any project idea that you like to improve [LFortran](https://lfortran.org/), for example by browsing open issues:
 
 https://gitlab.com/lfortran/lfortran/-/issues
 
