@@ -267,6 +267,32 @@ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 Marshall Ward ([@marshallward](https://github.com/marshallward))
 
+# LFortran
+
+Feel free to propose any project idea that you like, for example by browsing open issues:
+
+https://gitlab.com/lfortran/lfortran/-/issues
+
+Here are a few projects for inspiration:
+
+## Automatic Fortran to Python wrapping
+
+Add a backend to LFortran that automatically exposes (eventually all) Fortran module contents to Python. Similar to how f2py works, but using a robust production level parser and semantic analysis from LFortran.
+
+__Related issues:__
+- [lfortran#133](https://gitlab.com/lfortran/lfortran/-/issues/133): https://gitlab.com/lfortran/lfortran/-/issues/133
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik)),
+
+
+## Improve x86 code generation
+
+LFortran has a very fast x86 code generation [backend](https://gitlab.com/lfortran/lfortran/-/blob/e53817bf2c44eccf83aa50f12c395954089f895c/src/lfortran/codegen/asr_to_x86.cpp) which allows very fast compiling. Extend this backend to cover more Fortran features.
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik)),
+
 # Parsing and Tokenization
 
 ## Roundtrip Parser
