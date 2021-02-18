@@ -20,6 +20,28 @@
 
 ## Student application template
 
+**Please put this information at the top of your proposal.**
+
+* Your full name
+
+* University / current enrollment
+
+* Short bio / overview of your background
+
+* How can we contact you (email, GitHub username, etc.)?  This information
+  will help us associate all of your various usernames with you.
+
+  - Email
+  - GitHub username
+  - Any other user name you want us to know about
+
+Also, please use your full real name in your GSoC portal profile, so that it
+appears in the proposal list.
+
+**Include section about yourself and your experience with programming, git, open source or Fortran**
+
+**Your project: explain your project idea, provide details and provide a rough week by week timeline**
+
 ## Patch requirement
 
 Submit at least one pull request into any of the following repositories:
