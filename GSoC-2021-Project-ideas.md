@@ -302,6 +302,16 @@ Here is a list of issues that should be fixed in order to make automatic formatt
 __Mentors:__
 Ondrej Certik ([@certik](https://github.com/certik)),
 
+## Allow to use gfortran compiled module files
+
+There is a prototype parser for gfortran module files here: https://gitlab.com/lfortran/lfortran.py/-/blob/7a3b356122174d291562a5c47f0d2c9dc3b183da/lfortran/adapters/gfortran/mod.py. Port it to C++ and the current LFortran, and then allow such modules to be "used" in LFortran.
+
+__Related issues:__
+- [lfortran#52](https://gitlab.com/lfortran/lfortran/-/issues/52): Allow to "use" modules compiled by gfortran
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik)),
+
 
 # Parsing and Tokenization
 
