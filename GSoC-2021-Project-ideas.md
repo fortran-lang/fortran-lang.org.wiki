@@ -271,7 +271,7 @@ Marshall Ward ([@marshallward](https://github.com/marshallward))
 
 ## Roundtrip Parser
 
-Modify one of the following Fortran parsers as a roundtrip parser, which can recreate the original source code by fully capturing formatting data (case-sensitive variable names, whitespace, comments, etc.) alongside the syntactically essential content.
+Modify one of the following Fortran parsers as a roundtrip parser, which can recreate the original source code by fully capturing formatting data (case-sensitive variable names, whitespace, comments, etc.) alongside the syntactically essential content. The goal would be to develop code that both LFortran and Flint could use.
 
 - [LFortran](https://lfortran.org/)
 - [Flint](https://github.com/marshallward/flint/)
