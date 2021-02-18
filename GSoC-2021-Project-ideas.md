@@ -294,6 +294,15 @@ LFortran has a very fast x86 code generation [backend](https://gitlab.com/lfortr
 __Mentors:__
 Ondrej Certik ([@certik](https://github.com/certik)),
 
+## Finish the automatic formatter (lfortran fmt)
+
+Here is a list of issues that should be fixed in order to make automatic formatting via `lfortran fmt` more useful: https://gitlab.com/lfortran/lfortran/-/milestones/2. This project could work on fixing those and implement other improvements in order for `lfortran fmt` to work on some projects such as `stdlib`.
+
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik)),
+
+
 # Parsing and Tokenization
 
 ## Roundtrip Parser
