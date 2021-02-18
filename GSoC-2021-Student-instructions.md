@@ -22,3 +22,12 @@
 
 ## Patch requirement
 
+Submit at least one pull request into any of the following repositories:
+
+* https://github.com/fortran-lang/fpm
+* https://github.com/fortran-lang/stdlib
+* gitlab.com/lfortran/lfortran
+
+To do so, create an account at GitHub/GitLab, fork the repository, clone using git onto your local computer, add your modification to the code, commit, push into your fork and create a pull request. We will review it, please respond to reviews. The pull request must be merged. List all your pull requests (merged and open) in your application. If you have contributed to any of the projects before, please list that as well.
+
+If you need help with git and/or setting any of these projects up, please ask us at the Fortran Discourse. We will be happy to help.
