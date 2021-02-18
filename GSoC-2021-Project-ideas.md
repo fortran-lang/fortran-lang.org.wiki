@@ -281,7 +281,7 @@ Here are a few projects for inspiration:
 Add a backend to LFortran that automatically exposes (eventually all) Fortran module contents to Python. Similar to how f2py works, but using a robust production level parser and semantic analysis from LFortran.
 
 __Related issues:__
-- [lfortran#133](https://gitlab.com/lfortran/lfortran/-/issues/133): https://gitlab.com/lfortran/lfortran/-/issues/133
+- [lfortran#133](https://gitlab.com/lfortran/lfortran/-/issues/133): Automatic wrappers Fortran -> Python
 
 __Mentors:__
 Ondrej Certik ([@certik](https://github.com/certik)),
