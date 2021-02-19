@@ -2,16 +2,16 @@
 Welcome to the Fortran-Lang ideas page for students applying for Google Summer of Code (GSoC).
 If you are student interested in applying for GSoC, see the
 [Student instructions](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Student-instructions)
-page for more information.
+page for more information on how to apply.
 
 The list here is based on priorities identified by Fortran-Lang contributors and should inform students
 as to the state and direction of each project. If you are interested in an idea on this page, please
 contact us on our [Discourse](https://fortran-lang.discourse.group/c/gsoc-2021/11)
-to ask any questions you have and get the latest information about the project idea. Make sure you have
-read the existing discussion(s) in any linked issues.
+to ask any questions and get the latest information about the project idea.
+Please read the existing discussion(s) in any linked issues.
 
-The project ideas on this page are grouped by parent repository; make sure you have familiarised yourself
-with each repository before exploring the ideas here.
+The project ideas on this page are grouped by parent repository.
+Please familiarize yourself with each repository before exploring the ideas here.
 
 # Contents
 
@@ -41,15 +41,15 @@ with each repository before exploring the ideas here.
 
 ## Local package registry
 
-*fpm* currently supports decentralised package dependencies whereby dependencies are specified without a central registry.
-A long-term goal for Fortran-Lang is to host a community-supported registry of *fpm* packages and for *fpm* to support interfacing with this and other registries to simplify dependency management.
+Fpm currently supports decentralized package dependencies whereby dependencies are specified without a central registry.
+A long-term goal for Fortran-Lang is to host a community-supported registry of fpm packages and for fpm to support interfacing with this and other registries to simplify dependency management.
 
-This project idea aims to acomplish a major step towards a central package registry by implementing support in *fpm* for a locally-hosted package registry.
-In particular, this project idea will entail:
+This project idea aims to accomplish a major step towards a central package registry by implementing support in fpm for a locally hosted package registry.
+In particular, this project will entail:
 
 - Defining the manifest syntax to use dependencies from a registry
 - Implementing support for looking up and loading a (local) registry
-- Allowing *fpm* to manage a local registry by fetching it from a remote registry
+- Allowing fpm to manage a local registry by fetching it from a remote registry
 
 __Related issues:__
 - [fpm#321](https://github.com/fortran-lang/fpm/issues/321): Implement support for a local registry
@@ -65,17 +65,17 @@ Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Version constraint resolution
 
-The current decentralised package system in *fpm* allows dependencies to be fetched via a git repository url. As part of this, a git tag or commit can be given to require a specific version of a dependency. There is however no way of specifying version compatibility requirements (_e.g._ `>= 1.0.0, <2.0.0`) and no way to resolve many such requirements across a dependency tree.
+The current decentralized package system in fpm allows dependencies to be fetched via a git repository URL. As part of this, a git tag or commit can be given to require a specific version of a dependency. There is however no way of specifying version compatibility requirements (_e.g._ `>= 1.0.0, <2.0.0`) and no way to resolve such requirements across a dependency tree.
 
-This project idea will require:
+This project will involve:
 
 - Defining a manifest syntax for version compatibility matching
-- Implementing support in *fpm* for solving a set of version compatibility constraints
+- Implementing support in fpm for solving a set of version compatibility constraints
 
-A possible approach will be to to interface with an existing satisfiability solver such as:
+A possible approach would be to to interface with an existing satisfiability solver such as:
 
 - [libsolv](https://github.com/openSUSE/libsolv):
-  interface via `iso_c_binding` as separate fpm package
+  interface via `iso_c_binding` as a separate fpm package
 
 __See also:__ existing options for version matching syntax:
 
@@ -89,9 +89,9 @@ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Handling compiler arguments
 
-*fpm* currently has limited support for specifying the command line arguments supplied to the compiler and linker.
-This is an important functionality when compiling Fortran and C code and is a high-priority item for *fpm*.
-Once implemented this functionality also paves the way for supporting features such as *OpenMP* and *MPI*.
+Fpm currently has limited support for specifying the command line arguments supplied to the compiler and linker.
+This is an important functionality when compiling Fortran and C code and is a high-priority item for fpm.
+Once implemented this functionality also paves the way for supporting features such as OpenMP and MPI.
 
 Compiler argument handling must account for:
 
@@ -99,7 +99,7 @@ Compiler argument handling must account for:
 - Different build profiles (_e.g._ `release`, `debug`, `custom`)
 - Different argument types (_e.g._ link-time, local-project, project-wide, ...)
 
-This project idea will require:
+This project will involve:
 
 - Implementing manifest syntax for abstracting common compiler options (_e.g._ `fast-math`)
 - Implementing manifest syntax for manually specifying compiler flags for different build profiles / different compilers
@@ -117,21 +117,21 @@ Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional
 
 ## Preprocessor support
 
-Adding support for both built-in compiler preprocessors and external third-party preprocessors is important for *fpm* due to the additional flexibility they provide when building complex packages.
-In particular, the Fortran-lang [stdlib](https://github.com/fortran-lang/stdlib) project exploits the powerful [fypp](https://github.com/aradi/fypp) preprocessor for code generation and it is intended that stdlib will eventually be compatible as an *fpm* package.
+Adding support for both built-in compiler preprocessors and external third-party preprocessors is important for fpm due to the additional flexibility they provide when building complex packages.
+In particular, the Fortran-lang [stdlib](https://github.com/fortran-lang/stdlib) project exploits the powerful [fypp](https://github.com/aradi/fypp) preprocessor for code generation and we intend for stdlib to eventually be compatible as an fpm package.
 
-This project idea will require:
+This project will require:
 
 - Implementing a manifest syntax for defining preprocessor variables in a preprocessor-independent manner
 - Passing defined preprocessor variables to built-in preprocessors if necessary
 - Defining a manifest syntax for specifying a third-party preprocessor and the corresponding file suffixes
-- Modifying *fpm* to optionally invoke a third-party preprocessor before compiling sources
+- Modifying fpm to optionally invoke a third-party preprocessor before compiling sources
 
-Third-party preprocessors should be specified on a per-project basis, _i.e._ multiple preprocessors might be required, and *fpm* should be able to report useful errors for missing third-party preprocessors.
+Third-party preprocessors should be specified on a per-project basis, _i.e._ multiple preprocessors might be required, and fpm should be able to report useful errors for missing third-party preprocessors.
 
 __Related issues:__
-- [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ *fypp*)
-- [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in *fpm*
+- [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ fypp)
+- [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in fpm
 
 __Mentors:__ 
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
@@ -141,13 +141,14 @@ Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 The aim of this project is it to create a manifest specification to provide defaults to executable targets in fpm projects.
 Information can be passed as environment variables, command line arguments or as runner.
+Desired features include:
 
-- programs should have a way to find resources of which the relative position within the project source directory is known
-- the current binary directory to access other targets within a project
-- default runners like mpirun/cafrun or scripts from test frameworks should be usable to launch programs
-- a general syntax to define environment variables and command line arguments should be defined
+- Programs should have a way to find resources of which the relative position within the project source directory is known.
+- The current binary directory to access other targets within a project.
+- Default runners like `mpirun`/`cafrun` or scripts from test frameworks should be usable to launch programs.
+- A general syntax to define environment variables and command line arguments should be defined.
 
-Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as offical fortran-lang fpm package.
+Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as and official Fortran-lang fpm package.
 
 __Related issues:__
 - [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
@@ -162,11 +163,12 @@ Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional
 ## Source Code Distribution with Foreign Build Systems
 
 The aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
+Desired features include:
 
-- allow fpm to generate source code distributions with non-fpm build systems
-- generated source code distribution should allow to build fpm project without fpm, git or internet access
-- potential third-party build systems are CMake and meson
-- allows easier distribution and packaging of fpm via various packaging ecosystems
+- Allow fpm to generate source code distributions with non-fpm build systems.
+- Generated source code distribution should allow to build fpm project without fpm, git or internet access.
+- Potential third-party build systems are CMake and Meson.
+- Allow easier distribution and packaging of fpm via various packaging ecosystems.
 
 __Related issues:__
 - [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
@@ -200,13 +202,20 @@ Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
 
 ## Strings
 
+Traditionally, Fortran has had limited capabilities for strings and working with text data in general.
+Things have somewhat improved with Fortran 2003 that introduced deferred-length strings,
+however the core language still doesn't permit arrays of variable-length strings.
+Further, functions for splitting, joining, and sorting strings that are common in many other languages
+are not available in Fortran out of the box.
+This project will entail designing, implementing, and testing a suite of string functions and data types in the Fortran stdlib.
+
 __Related issues:__
 - [stdlib#69](https://github.com/fortran-lang/stdlib/issues/69): String handling routines
 - [stdlib#241](https://github.com/fortran-lang/stdlib/issues/241): Include a `split` function (202X feature)
 - [stdlib#268](https://github.com/fortran-lang/stdlib/issues/268): Proposal for lists of strings
 
 __Prior work:__
-- iso_varying_string (functional string handling)
+- `iso_varying_string` (functional string handling)
   - implementation by [Rich Townsend](http://www.astro.wisc.edu/~townsend/static.php?ref=iso-varying-string)
   - implementation by [Brad Richardson](https://gitlab.com/everythingfunctional/iso_varying_string)
   - implementation by [J.L. Schonfelder](https://cyber.dabamos.de/programming/modernfortran/iso_vsta.f95)
@@ -217,7 +226,7 @@ __Prior work:__
 
 __WIP:__
 - [stdlib#269, stdlib#311](https://github.com/fortran-lang/stdlib/pull/311): String list
-- [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the `split` instrinsic for Fortran 202x
+- [fortran202x_split](https://github.com/milancurcic/fortran202x_split): Implementation of the Fortran 202x `split` intrinsic
 
 __Mentors:__ 
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
@@ -225,11 +234,11 @@ Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Containers
 
-Fortran offers all the ingredients needed for building a library of abstract data types, such as linked lists, heaps or binary trees. There is quite a lot of material available already, but the aim of this project is to provide a standardised implementation that can be used "off the shelf". Some requirements: storage of arbitrary types of data, flexible API, so that all common uses are covered, open to further expansion.
+Fortran offers all the ingredients needed for building a library of abstract data types, such as linked lists, heaps or binary trees. There is quite a lot of material available already, but the aim of this project is to provide a standardized implementation that can be used "off the shelf". Requirements include storage of arbitrary types of data and flexible API, so that all common uses are covered, open to further expansion.
 
-Implementing a whole library would be very ambitious indeed and given the historical focus of Fortran on performance, it may be more appropriate to restrict this project to one particular type, for instance a linked list, and examine a number of implementations and their performance characteristics. This would include: timing under various usage scenarios, memory use (amount and fragmentation), possibly other aspects.
+Implementing a whole library would be ambitious, and given the historical focus of Fortran on performance, it may be more appropriate to restrict this project to one particular type, for instance a linked list, and examine a number of implementations and their performance characteristics. This would include timing under various usage scenarios, memory use (amount and fragmentation), and other aspects.
 
-__Potential related issues:__
+__Related issues:__
 - [stdlib#27](https://github.com/fortran-lang/stdlib/issues/27): Define a base user class to support ADTs, sorting
 - [stdlib#68](https://github.com/fortran-lang/stdlib/issues/68): Linked list
 
@@ -237,9 +246,11 @@ __Mentors:__
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
-## OS integration: filesystem
+## OS integration: File system
 
-Cross-platform solution for file system operations.
+Currently, file system operations such as listing contents of directories, traversing directories, and similar,
+are restricted to 3rd party libraries and compiler extensions that are platform-specific and not portable.
+This project will entail designing and implementing a cross-platform solution for file system operations.
 
 __Related issues:__
 - [stdlib#201](https://github.com/fortran-lang/stdlib/issues/201): File system operations
@@ -252,7 +263,7 @@ __Mentors__:
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
 Marshall Ward ([@marshallward](https://github.com/marshallward))
 
-## OS integration: subprocesses
+## OS integration: Subprocesses
 
 Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
 
@@ -330,9 +341,9 @@ Marshall Ward ([@marshallward](https://github.com/marshallward))
 
 ## Maintenance of the [FORD](https://github.com/Fortran-FOSS-Programmers/ford) project
 
-- check and organize the issue tracker
-- sort and review pull request
-- ping pull request authors and merge patches
+- Check and organize the issue tracker
+- Sort and review pull request
+- Ping pull request authors and merge patches
 
 __Mentors:__
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
