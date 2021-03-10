@@ -187,20 +187,22 @@ Laurence Kedward ([@lkedward](https://github.com/lkedward))
 Fortran compilers' support for ISO Fortran standards generally lag the publication of the standard by
 several years or longer.  Fortran consultants Ian Chivers and Jane Sleightholme periodically publish
 a [paper](https://dl.acm.org/doi/10.1145/3432987.3432991) containing a table detailing the standard
-features supported by 10 compilers.  Gathering the tabulated data requires a considerablle amount of
+features supported by 10 compilers.  Gathering the tabulated data requires a considerable amount of
 effort on the part of the authors and the compiler developers.  The chosen venue for publishing the 
 table also puts it behind a paywall: access requires a subscription to ACM SIGPLAN Fortran Forum.
-The project will automate the  generation of the table and empower the community to contribute to
+The project will automate the generation of the table, make it more detailed and empower the community to contribute to
 by submitting small tests to an open-source conformance test suite.
 
 __Prior work:__
 - [fortran-compiler-tests](https://github.com/nncarlson/fortran-compiler-tests)
 - [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
 - [Defunct](https://github.com/sourceryinstitute/Defunct)
+- [Fortran Testsuite Proposal](https://github.com/j3-fortran/fortran_proposals/issues/57)
 
 __Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
+Ondřej Čertík ([@certik](https://github.com/certik))
 
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
