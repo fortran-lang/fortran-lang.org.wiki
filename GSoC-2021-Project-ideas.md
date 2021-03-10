@@ -201,7 +201,7 @@ __Prior work:__
 
 __Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
-Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus))
+Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
 Ondřej Čertík ([@certik](https://github.com/certik))
 
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
