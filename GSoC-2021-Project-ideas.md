@@ -287,11 +287,54 @@ Marshall Ward ([@marshallward](https://github.com/marshallward))
 
 # LFortran
 
+Here we list some of the main projects, see https://gitlab.com/lfortran/lfortran/-/wikis/GSoC-2021-Ideas for more ideas.
+
 Feel free to propose any project idea that you like to improve [LFortran](https://lfortran.org/), for example by browsing open issues:
 
 https://gitlab.com/lfortran/lfortran/-/issues
 
-Here are a few projects for inspiration:
+We list the project ideas sorted by priority that we would like to see them implemented.
+
+## Finish AST generation
+
+LFortran has a Bison based parser implemented in the [parser.yy](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/src/lfortran/parser/parser.yy) file that can parse most of Fortran. Not all the grammar rules there are converted to AST yet. The purpose of this project would be to systematically go over the `parser.yy` file and ensure AST is always generated for all grammar rules. [AST.asdl](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/grammar/AST.asdl) contains a list of AST nodes. You can read the comment there that explains the background and design motivation behind AST. The AST nodes are constructed from the grammar actions (specified between the `{ ... }` in `parser.yy`) using macros that are defined in the [semantics.h](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/src/lfortran/parser/semantics.h) file.
+
+The project would add all missing AST nodes into `AST.asdl`, add macros to `semantics.h` and use them in `parser.yy`.
+
+If you have any questions, please do not hesitate to ask, we can discuss or provide more details.
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik))
+
+## Implementation of features on the ASR and LLVM level
+
+The roadmap https://gitlab.com/lfortran/lfortran/-/issues/272 issue contains a list of Fortran features that we want implemented. Each feature should be implemented at the ASR level and in the LLVM backend to be complete. If AST is missing for a given feature, then it has to be implemented also.
+
+Here you can pick a feature or a set of features from the list and propose it as a GSoC project. In other words, this project idea can accommodate multiple student projects.
+
+List of resources for more information and background:
+
+* [ASR.asdl](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/grammar/ASR.asdl), the comment at the top explains the design motivation
+* [asr_to_llvm.cpp](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/src/lfortran/codegen/asr_to_llvm.cpp) is the LLVM backend
+* [ast_to_asr.cpp](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/src/lfortran/semantics/ast_to_asr.cpp) is the AST -> ASR conversion where all semantics checks are being done and compiler errors reported to the user
+* [Developer Tutorial](https://docs.lfortran.org/developer_tutorial)
+
+If you have any questions, please do not hesitate to ask, we can discuss or provide more details.
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik))
+
+## Improve x86 code generation
+
+LFortran has a very fast x86 code generation backend implemented in [asr_to_x86.cpp](https://gitlab.com/lfortran/lfortran/-/blob/e53817bf2c44eccf83aa50f12c395954089f895c/src/lfortran/codegen/asr_to_x86.cpp) which allows very fast compiling (many times faster than going via LLVM). The x86 backend does not do any optimizations, so it is meant to be used in Debug mode only. As every backend in LFortran, the backend receives the code as [ASR](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/grammar/ASR.asdl), and it recursively walks over each ASR node and generates x86 machine code.
+
+The purpose of this project would be to extend this backend to cover more Fortran features.
+
+If you have any questions, please do not hesitate to ask, we can discuss or provide more details.
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik))
+
 
 ## Automatic Fortran to Python wrapping
 
@@ -303,21 +346,13 @@ __Related issues:__
 __Mentors:__
 Ondrej Certik ([@certik](https://github.com/certik)),
 
-
-## Improve x86 code generation
-
-LFortran has a very fast x86 code generation [backend](https://gitlab.com/lfortran/lfortran/-/blob/e53817bf2c44eccf83aa50f12c395954089f895c/src/lfortran/codegen/asr_to_x86.cpp) which allows very fast compiling. Extend this backend to cover more Fortran features.
-
-__Mentors:__
-Ondrej Certik ([@certik](https://github.com/certik)),
-
 ## Finish the automatic formatter (lfortran fmt)
 
 Here is a list of issues that should be fixed in order to make automatic formatting via `lfortran fmt` more useful: https://gitlab.com/lfortran/lfortran/-/milestones/2. This project could work on fixing those and implement other improvements in order for `lfortran fmt` to work on some projects such as `stdlib`.
 
 
 __Mentors:__
-Ondrej Certik ([@certik](https://github.com/certik)),
+Ondrej Certik ([@certik](https://github.com/certik))
 
 ## Allow to use gfortran compiled module files
 
