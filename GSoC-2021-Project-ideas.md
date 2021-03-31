@@ -13,6 +13,8 @@ Please read the existing discussion(s) in any linked issues.
 The project ideas on this page are grouped by parent repository.
 Please familiarize yourself with each repository before exploring the ideas here.
 
+Contacts for mentors: https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Mentors
+
 # Contents
 
 - [Fortran Package Manager (fpm)](#fortran-package-manager-fpm)
