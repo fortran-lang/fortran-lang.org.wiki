@@ -1,0 +1,42 @@
+Knowledge base for the preparation of the monthly newsletter.
+
+## Champion of the month
+
+To keep the monthly newsletter on track and on time we elect a member of the community responsible for publishing the newsletter.
+Responsibilities are to timely initiate the draft for the newsletter and invite contributors as well as merge the final newsletter on time.
+
+| month | primary | backup |
+| --- | --- | --- |
+| June 2021 | Sebastian (@awvwgk) |
+| July 2021 |
+| August 2021 |
+| September 2021 |
+| October 2021 |
+| November 2021 |
+| December 2021 |
+
+
+## Repository activities
+
+This section collects updates from the repositories in the [@fortran-lang](https://github.com/fortran-lang) namespace, which includes the activity at [stdlib](https://github.com/fortran-lang/stdlib), [fpm](https://github.com/fortran-lang/fpm) and [fortran-lang.org](https://github.com/fortran-lang/fortran-lang.org).
+Listed are open pull request and pull requests merged in the month, as well as notable events around the project, like releases, associated repositories (like [setup-fpm](https://github/fortran-lang/setup-fpm) for fpm or [stdlib-cmake-example](https://github.com/fortran-lang/stdlib-cmake-example)) or new projects (like [the discussion board for fpm](https://github.com/fortran-lang/fpm/discussions)).
+
+
+## Monthly call
+
+The monthly newsletter contains a link to the recording of the monthly call.
+The recordings are uploaded to the [Fortran-lang YouTube channel](https://www.youtube.com/channel/UCTYRAlVmMCGGcrMkKxQLurw).
+Check the recording of the last month and select the embed option under share to get the link.
+The HTML to include the link with preview usually looks like:
+
+```html
+<iframe width="560" height="315" src="https://www.youtube.com/embed/06hVFA8ApG4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+```
+
+
+## Compiler section
+
+The compiler sections are usually written in collaboration with the developers of the respective compilers.
+
+- [LFortran](https://lfortran.org) updates are provided by Ondřej Čertík ([@certik](https://github.com/certik))
+- [Classic Flang](https://github.com/flang-compiler/flang)/[LLVM Flang](https://github.com/llvm/llvm-project/tree/main/flang) updates are provided by Alexis Perry-Holby ([@AlexisPerry](https://github.com/AlexisPerry))
