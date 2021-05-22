@@ -2,14 +2,17 @@ Knowledge base for the preparation of the monthly newsletter.
 
 ## Champion of the month
 
-To keep the monthly newsletter on track and on time we elect a member of the community responsible for publishing the newsletter.
+To keep the monthly newsletter on track and on time, we elect a member of the community responsible for publishing the newsletter.
 Responsibilities are to timely initiate the draft for the newsletter and invite contributors as well as merge the final newsletter on time.
+Please enter your name in the table below if you'd like to champion a newsletter in a month that is available.
+The month in each row refers to the **month of publication**, so the  responsibility falls in the second half of the **previous month**.
+For example, signing up for August would require you to push the newsletter draft during the last week of July.
 
 | month | primary | backup |
 | --- | --- | --- |
 | June 2021 | Sebastian (@awvwgk) |
 | July 2021 |
-| August 2021 |
+| August 2021 | Milan Curcic |
 | September 2021 |
 | October 2021 |
 | November 2021 |
@@ -40,3 +43,5 @@ The compiler sections are usually written in collaboration with the developers o
 
 - [LFortran](https://lfortran.org) updates are provided by Ondřej Čertík ([@certik](https://github.com/certik))
 - [Classic Flang](https://github.com/flang-compiler/flang)/[LLVM Flang](https://github.com/llvm/llvm-project/tree/main/flang) updates are provided by Alexis Perry-Holby ([@AlexisPerry](https://github.com/AlexisPerry))
+
+When opening a newsletter draft PR, please mark @certik and @AlexisPerry as reviewers to let them know that the PR is waiting for their contributions.
