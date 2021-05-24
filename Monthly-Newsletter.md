@@ -10,8 +10,8 @@ For example, signing up for August would require you to push the newsletter draf
 
 | month | primary | backup |
 | --- | --- | --- |
-| June 2021 | Sebastian (@awvwgk) |
-| July 2021 |
+| June 2021 | Sebastian (@awvwgk) | Laurence |
+| July 2021 | Laurence |
 | August 2021 | Milan Curcic |
 | September 2021 |
 | October 2021 |
