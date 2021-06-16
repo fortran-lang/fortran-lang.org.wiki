@@ -20,7 +20,7 @@ Related discussion: [fpm#338](https://github.com/fortran-lang/fpm/discussions/33
 ## [Webpage](https://fortran-lang.org)
 
 
-## [Community)(https://fortran-lang.discourse.group)
+## [Community](https://fortran-lang.discourse.group)
 
 
 ## [LFortran](https://lfortran.org)
