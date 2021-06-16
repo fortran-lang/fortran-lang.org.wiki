@@ -25,6 +25,7 @@ Related discussion: [fpm#338](https://github.com/fortran-lang/fpm/discussions/33
 
 ## [LFortran](https://lfortran.org)
 
-* Compile every open source and commercial project (that we can access) using both LLVM and C++ backends, as well as interactively
+* F2018 support: Compile every open source and commercial project (that we can access) using both LLVM and C++ backends, as well as interactively
+* Compile Fortran 95 using the direct x86 backend, be the fastest Fortran compiler using this backend in terms of compilation speed (stretch goal: F2018 support using the x86 backend; add ARM backend)
 * In terms of performance of the generated (compiled) code, ideally on par with GFortran, more realistically within a factor of 2x on most benchmarks.
 * Developers: at least 10 contributors on average in any given month
