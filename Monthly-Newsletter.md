@@ -45,3 +45,10 @@ The compiler sections are usually written in collaboration with the developers o
 - [Classic Flang](https://github.com/flang-compiler/flang)/[LLVM Flang](https://github.com/llvm/llvm-project/tree/main/flang) updates are provided by Alexis Perry-Holby ([@AlexisPerry](https://github.com/AlexisPerry))
 
 When opening a newsletter draft PR, please mark @certik and @AlexisPerry as reviewers to let them know that the PR is waiting for their contributions.
+
+## Contributor data
+
+The contributor stats shown at the bottom of our [Fortran-lang Community](https://fortran-lang.org/community/) page are currently updated manually at the end of each month.
+The data are collected from Github using the `download_issues.py` script from <https://gitlab.com/certik/github_stats>.
+The script is run for each of the main Fortran-lang repositories as well as the [j3/fortran_proposals](https://github.com/j3-fortran/fortran_proposals) repository - you must edit script to specify the desired repository.
+The script outputs a `data.json` file on completion which must be copied to the [`community/github_stats_data`](https://github.com/fortran-lang/fortran-lang.org/tree/master/community/github_stats_data) folder and renamed according to the repository.
