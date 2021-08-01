@@ -14,7 +14,7 @@ For example, signing up for August would require you to push the newsletter draf
 | July 2021 | Laurence |
 | August 2021 | Milan Curcic |
 | September 2021 |
-| October 2021 |
+| October 2021 | Laurence |
 | November 2021 |
 | December 2021 |
 
