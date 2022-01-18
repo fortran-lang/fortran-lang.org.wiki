@@ -1,0 +1,1 @@
+Fortran-lang will be applying for the [Google Summer of Code 2022](https://summerofcode.withgoogle.com/).
