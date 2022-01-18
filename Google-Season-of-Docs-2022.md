@@ -1,0 +1,1 @@
+Fortran-lang will be applying for the [Google Season of Docs 2022](https://developers.google.com/season-of-docs).
