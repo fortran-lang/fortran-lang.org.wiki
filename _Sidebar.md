@@ -7,3 +7,7 @@
 * [Project Ideas](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Project-ideas)
 * [Organization Application](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Organization-Application)
 * [Mentors](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Mentors)
+
+[**Google Summer of Code 2022**](https://github.com/fortran-lang/fortran-lang.org/wiki/Google-Summer-of-Code-2022)
+
+[**Google Season of Docs 2022**](https://github.com/fortran-lang/fortran-lang.org/wiki/Google-Season-of-Docs-2022)
