@@ -52,7 +52,9 @@ of the produced object and executable binaries.
 "Tree shaking" is an optimization technique commonly used in the JavaScript ecosystem.
 It allows a build system to exclude unused modules and procedures from dependencies.
 For example, if a small fpm project uses only `optval()` from `stdlib_optval`,
-fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of `stdlib_optval`)
+fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of `stdlib_optval`).
+While initially perhaps negligible, this problem will become more apparent as the fpm
+ecosystem grows and more large packages become fpm-compatible.
 
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
@@ -75,7 +77,7 @@ and Webassembly to allow running Fortran in the browser.
 This project would involve modernizing one or more widely used classic Fortran
 libraries ("PACKs") from Netlib.
 
-See [this Discourse threat](https://fortran-lang.discourse.group/t/packs-the-classic-fortran-libraries/2751)
+See [this Discourse thread](https://fortran-lang.discourse.group/t/packs-the-classic-fortran-libraries/2751)
 for more info. 
 
 ## Port fortran-lang.org to Sphinx
