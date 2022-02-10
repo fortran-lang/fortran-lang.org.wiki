@@ -24,6 +24,72 @@ Contacts for mentors: https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC
 
 # Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
 
+## Version constraint resolution
+
+See [2021 project idea](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Project-ideas#version-constraint-resolution)
+
+## Local package repository
+
+This project would entail designing and implementing a hosted repository of fpm
+packages for secure and persistent downloads.
+It would involve, but not limited to, ensuring that the package
+
+* is available, even if its upstream GitHub repository is moved or deleted
+* compiles and tests successfully
+* is secure, i.e. no malware was introduced
+
+See also [2021 project idea](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Project-ideas#local-package-registry)
+
+## fpm-ize the Fortran ecosystem
+
+This project would entail researching the Fortran library and application ecosystem (on GitHub and beyond)
+and collaborate with package maintainers on making their package fpm-compatible. 
+
+## Tree shaking
+
+Building a large dependency (such as stdlib, for example) is both slow and increases the size
+of the produced object and executable binaries.
+"Tree shaking" is an optimization technique commonly used in the JavaScript ecosystem.
+It allows a build system to exclude unused modules and procedures from dependencies.
+For example, if a small fpm project uses only `optval()` from `stdlib_optval`,
+fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of `stdlib_optval`)
+
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
 # LFortran ([lfortran](https://gitlab.com/lfortran/lfortran))
+
+## Compile stdlib, fpm, and other Fortran-lang projects
+
+In this project, the student would work on implementing LFortran features
+toward successfully compiling stdlib, fpm, and other Fortran-lang projects.
+
+## Allow running Fortran in the browser
+
+This project would entail working with LFortran, LLVM, Emscripten,
+and Webassembly to allow running Fortran in the browser.
+
+# Other
+
+## Modernize one or more classic Fortran libraries ("PACKs") from Netlib
+
+This project would involve modernizing one or more widely used classic Fortran
+libraries ("PACKs") from Netlib.
+
+See [this Discourse threat](https://fortran-lang.discourse.group/t/packs-the-classic-fortran-libraries/2751)
+for more info. 
+
+## Port fortran-lang.org to Sphinx
+
+This project would involve porting the Fortran-lang website from the current framework (Jekyll)
+to Sphinx+Myst parser for internationalization support and ease of maintenance.
+
+## Build or embed online playground for fortran-lang.org
+
+An online (in-browser) Fortran playground on the landing page of fortran-lang.org
+would allow visitors to try out Fortran immediately, without having to install
+the compiler locally.
+There are different possible approaches:
+* Send source code to a server that compiles and runs the code and returns the output
+* Compile and run a subset of Fortran in the browser via Webassembly and Emscripten
+* Embed a reduced version of an LFortran Jupyter notebook
+* Embed an existing playground like Repl.it or Compiler Explorer
