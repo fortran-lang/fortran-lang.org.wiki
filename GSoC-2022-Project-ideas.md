@@ -58,6 +58,38 @@ ecosystem grows and more large packages become fpm-compatible.
 
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
+## OS integration: File system
+
+Currently, file system operations such as listing contents of directories, traversing directories, and similar,
+are restricted to 3rd party libraries and compiler extensions that are platform-specific and not portable.
+This project will entail designing and implementing a cross-platform solution for file system operations.
+
+__Related issues:__
+- [stdlib#201](https://github.com/fortran-lang/stdlib/issues/201): File system operations
+- [stdlib#220](https://github.com/fortran-lang/stdlib/issues/220): API for file system operations, directory manipulation
+
+__WIP implementation:__
+- [stdlib_os](https://github.com/MarDiehl/stdlib_os)
+
+__Mentors__:
+
+
+
+## OS integration: Subprocesses
+
+Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
+
+__Related issues:__
+- [stdlib#22](https://github.com/fortran-lang/stdlib/issues/22): Interface to POSIX I/O API
+- [stdlib#308](https://github.com/fortran-lang/stdlib/issues/308): Subprocesses and Multiprocessing
+
+__Discourse thread:__
+- [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
+
+__Mentors:__
+
+
+
 # LFortran ([lfortran](https://gitlab.com/lfortran/lfortran))
 
 ## Compile stdlib, fpm, and other Fortran-lang projects
