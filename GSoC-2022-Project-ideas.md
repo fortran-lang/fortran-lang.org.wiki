@@ -112,7 +112,7 @@ Enhance the frontend parser to allow for more generic extensions and keywords. I
 
 This also involves adding nodes to the ASR itself.
 
-__Mentors:__ [Rohit Goswami]([@HaoZeke](https://github.com/HaoZeke))
+__Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
 
 ## Language Server
 
