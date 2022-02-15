@@ -107,6 +107,14 @@ and Webassembly to allow running Fortran in the browser.
 - use LLVM and Emscripten to compile Fortran code to Webassembly
 - create custom Webassembly backend for LFortran and compile LFortran itself to Webassembly
 
+## Parser + ASR
+Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
+
+This also involves adding nodes to the ASR itself.
+
+## Language Server
+
+This project would be used to first serialize the ASR and then use it within a language server.
 
 # Other
 
