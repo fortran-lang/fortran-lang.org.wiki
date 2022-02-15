@@ -108,6 +108,12 @@ and Webassembly to allow running Fortran in the browser.
 
 This project would involve modernizing one or more widely used classic Fortran
 libraries ("PACKs") from Netlib.
+Activities may include but not limited to
+
+* Writing a test suite
+* Documenting installation, API, how-to tutorials
+* Transitioning to maintenance under Fortran-lang on GitHub
+* Enabling building and running for major OSs via CI
 
 See [this Discourse thread](https://fortran-lang.discourse.group/t/packs-the-classic-fortran-libraries/2751)
 for more info. 
@@ -127,3 +133,10 @@ There are different possible approaches:
 * Compile and run a subset of Fortran in the browser via Webassembly and Emscripten
 * Embed a reduced version of an LFortran Jupyter notebook
 * Embed an existing playground like Repl.it or Compiler Explorer
+
+## Get fortran-lang/minpack to be used in SciPy
+
+[fortran-lang/minpack #14](https://github.com/fortran-lang/minpack/issues/14)
+
+The participant would work with Fortran-lang and SciPy teams toward implementing
+fortran-lang/minpack in SciPy.
