@@ -56,6 +56,8 @@ fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of 
 While initially perhaps negligible, this problem will become more apparent as the fpm
 ecosystem grows and more large packages become fpm-compatible.
 
+__Mentors:__ Laurence Kedward ([@lkedward](https://github.com/LKedward))
+
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
 ## OS integration: File system
