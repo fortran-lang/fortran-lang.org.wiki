@@ -104,6 +104,10 @@ toward successfully compiling stdlib, fpm, and other Fortran-lang projects.
 This project would entail working with LFortran, LLVM, Emscripten,
 and Webassembly to allow running Fortran in the browser.
 
+- use LLVM and Emscripten to compile Fortran code to Webassembly
+- create custom Webassembly backend for LFortran and compile LFortran itself to Webassembly
+
+
 # Other
 
 ## Modernize one or more classic Fortran libraries ("PACKs") from Netlib
