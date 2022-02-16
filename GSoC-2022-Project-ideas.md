@@ -99,6 +99,15 @@ __Mentors:__
 In this project, the student would work on implementing LFortran features
 toward successfully compiling stdlib, fpm, and other Fortran-lang projects.
 
+The project can be any one of the following,
+
+1. Compile with `--symtab-only` mode (Recommended for 18 hours/week sized projects)
+2. Compile with normal `lfortran` i.e., without using any extra flags - `stdlib` already compiles with `--symtab-only` mode (though `stdlib/tests` don't work as of now but other than that everything works). For compiling without any flags, the work is in progress. [This gist](https://gist.github.com/czgdp1807/a4ad276fdb42f6ebb043389427fba635) contains instructions to find out the current state. You can do something similar for `fpm` and other Fortran-lang projects. Note that, it would be good to use a specific commit of `stdlib`, `fpm` through out the project, instead of always using the `master`/`main` branches. (Recommended for 36 hours/week sized projects. For `stdlib` we will consider 18 hours/week sized projects because, `--symtab-only` mode is already working to a great extent).
+3. Adding support to LLVM backend for `stdlib` - This cannot be done without significantly making progress on second idea (i.e., the above point). So, it is recommended for 36 hours/week sized projects.
+
+
+**Mentors** - Gagandeep Singh (Gitlab - [@czgdp18071](https://gitlab.com/czgdp18071))
+
 ## Allow running Fortran in the browser
 
 This project would entail working with LFortran, LLVM, Emscripten,
