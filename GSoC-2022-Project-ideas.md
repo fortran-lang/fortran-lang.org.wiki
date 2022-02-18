@@ -81,7 +81,7 @@ __Mentors__:
 
 Cross-platform solution to abstract POSIX and Windows API for creating subprocesses.
 
-__Related issue:__
+__Related issues:__
 - [stdlib#22](https://github.com/fortran-lang/stdlib/issues/22): Interface to POSIX I/O API
 - [stdlib#308](https://github.com/fortran-lang/stdlib/issues/308): Subprocesses and Multiprocessing
 
@@ -96,7 +96,7 @@ __Mentors:__
 Implementing a standardized API for procedures to handle (COO and CSR) sparse matrices.
 Both non-OO low level API and OO API should be implemented.
 
-Related:
+__Related issue__:
 - [#38](https://github.com/fortran-lang/stdlib/issues/38)
 
 __WIP implementation__:
