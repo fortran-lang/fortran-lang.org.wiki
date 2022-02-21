@@ -1,4 +1,4 @@
-# GSoC 2022 Participant Instructions
+# GSoC 2022 Contributor Instructions
 
 ## Application process outline
 
