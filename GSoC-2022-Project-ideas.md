@@ -45,6 +45,13 @@ See also [2021 project idea](https://github.com/fortran-lang/fortran-lang.org/wi
 This project would entail researching the Fortran library and application ecosystem (on GitHub and beyond)
 and collaborate with package maintainers on making their package fpm-compatible. 
 
+## Support for C++
+
+Enabling fpm to compile C++ projects would make a whole number of projects available in the Fortran ecosystems, most importantly the LFortran compiler and its AST parser.
+This requires fpm to handle C++ headers and modules (source scanner) and being able to link Fortran and C++ correctly into executables.
+
+__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+
 ## Tree shaking
 
 Building a large dependency (such as stdlib, for example) is both slow and increases the size
@@ -56,7 +63,7 @@ fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of 
 While initially perhaps negligible, this problem will become more apparent as the fpm
 ecosystem grows and more large packages become fpm-compatible.
 
-__Mentors:__ Laurence Kedward ([@lkedward](https://github.com/LKedward))
+__Mentors:__ Laurence Kedward ([@lkedward](https://github.com/LKedward)), Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
@@ -88,7 +95,7 @@ __Related issues:__
 __Discourse thread:__
 - [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
-__Mentors:__
+__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 
 ## Sparse matrices
@@ -160,6 +167,8 @@ for more info.
 
 This project would involve porting the Fortran-lang website from the current framework (Jekyll)
 to Sphinx+Myst parser for internationalization support and ease of maintenance.
+
+__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Build or embed online playground for fortran-lang.org
 
