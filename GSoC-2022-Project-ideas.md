@@ -22,24 +22,62 @@ Contacts for mentors: https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC
 
 ## Version constraint resolution
 
-See [2021 project idea](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Project-ideas#version-constraint-resolution)
+The current decentralized package system in fpm allows dependencies to be fetched via a git repository URL. As part of this, a git tag or commit can be given to require a specific version of a dependency. There is however no way of specifying version compatibility requirements (_e.g._ `>= 1.0.0, <2.0.0`) and no way to resolve such requirements across a dependency tree.
+
+This project will involve:
+
+- Defining a manifest syntax for version compatibility matching
+- Implementing support in fpm for solving a set of version compatibility constraints
+
+A possible approach would be to to interface with an existing satisfiability solver such as:
+
+- [libsolv](https://github.com/openSUSE/libsolv):
+  interface via `iso_c_binding` as a separate fpm package
+
+__See also:__ existing options for version matching syntax:
+
+- [conda](https://docs.conda.io/projects/conda-build/en/latest/resources/package-spec.html#package-match-specifications)
+- [npm](https://docs.npmjs.com/about-semantic-versioning/)
+- [cargo](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)
+
+__Mentors:__
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Local package repository
 
-This project would entail designing and implementing a hosted repository of fpm
-packages for secure and persistent downloads.
-It would involve, but not limited to, ensuring that the package
+Fpm currently supports decentralized package dependencies whereby dependencies are specified without a central registry.
+A long-term goal for Fortran-Lang is to host a community-supported registry of fpm packages and for fpm to support interfacing with this and other registries to simplify dependency management.
 
-* is available, even if its upstream GitHub repository is moved or deleted
-* compiles and tests successfully
-* is secure, i.e. no malware was introduced
+This project idea aims to accomplish a major step towards a central package registry by implementing support in fpm for a locally hosted package registry.
+In particular, this project will entail:
 
-See also [2021 project idea](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2021-Project-ideas#local-package-registry)
+- Defining the manifest syntax to use dependencies from a registry
+- Implementing support for looking up and loading a (local) registry
+- Allowing fpm to manage a local registry by fetching it from a remote registry
+
+__Related issues:__
+- [fpm#321](https://github.com/fortran-lang/fpm/issues/321): Implement support for a local registry
+- [fpm#35](https://github.com/fortran-lang/fpm/issues/35): Full package registry
+
+__See also:__
+- [fpm-registry](https://github.com/fortran-lang/fpm-registry): Prototype central registry
+- [fpm-search](https://github.com/urbanjost/fpm-search): fpm app for searching the registry for fpm packages
+
+__Mentors:__
+Laurence Kedward ([@lkedward](https://github.com/lkedward)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## fpm-ize the Fortran ecosystem
 
-This project would entail researching the Fortran library and application ecosystem (on GitHub and beyond)
-and collaborate with package maintainers on making their package fpm-compatible. 
+Research the Fortran library and application ecosystem (on GitHub and beyond)
+and collaborate with package maintainers on making their package fpm-compatible.
+In this project, the contributor and mentor would research and identify a limited
+number of Fortran packages that would be feasible to make compatible with fpm,
+and that would have a relatively high impact.
+
+__Mentors:__
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Support for C++
 
@@ -106,7 +144,7 @@ __WIP implementation__:
 - [#189](https://github.com/fortran-lang/stdlib/pull/189)
 
 __Mentors:__
-
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 # LFortran ([lfortran](https://gitlab.com/lfortran/lfortran))
 
@@ -144,20 +182,6 @@ __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
 This project would be used to first serialize the ASR and then use it within a language server.
 
 # Other
-
-## Modernize one or more classic Fortran libraries ("PACKs") from Netlib
-
-This project would involve modernizing one or more widely used classic Fortran
-libraries ("PACKs") from Netlib.
-Activities may include but not limited to
-
-* Writing a test suite
-* Documenting installation, API, how-to tutorials
-* Transitioning to maintenance under Fortran-lang on GitHub
-* Enabling building and running for major OSs via CI
-
-See [this Discourse thread](https://fortran-lang.discourse.group/t/packs-the-classic-fortran-libraries/2751)
-for more info. 
 
 ## Port fortran-lang.org to Sphinx
 
