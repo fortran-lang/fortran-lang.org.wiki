@@ -14,9 +14,7 @@ Please read the existing discussion(s) in any linked issues.
 The project ideas on this page are grouped by the repository.
 Please familiarize yourself with each repository before exploring the ideas here.
 
-<!--
-Contacts for mentors: https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2022-Mentors
--->
+Contacts for prospective mentors: https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2022-Mentors
 
 # Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
 
