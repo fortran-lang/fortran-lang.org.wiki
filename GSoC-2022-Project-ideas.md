@@ -67,6 +67,7 @@ __See also:__
 
 __Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## fpm-ize the Fortran ecosystem
@@ -183,7 +184,9 @@ fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of 
 While initially perhaps negligible, this problem will become more apparent as the fpm
 ecosystem grows and more large packages become fpm-compatible.
 
-__Mentors:__ Laurence Kedward ([@lkedward](https://github.com/LKedward)), Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+__Mentors:__
+Laurence Kedward ([@lkedward](https://github.com/LKedward)),
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
@@ -201,8 +204,8 @@ __WIP implementation:__
 - [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
 __Mentors__:
-
-
+Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## OS integration: Subprocesses
 
@@ -230,6 +233,7 @@ __WIP implementation__:
 - [#189](https://github.com/fortran-lang/stdlib/pull/189)
 
 __Mentors:__
+Ondřej Čertík ([@certik](https://github.com/certik))
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 # LFortran ([lfortran](https://gitlab.com/lfortran/lfortran))
