@@ -14,7 +14,10 @@ Please read the existing discussion(s) in any linked issues.
 The project ideas on this page are grouped by the repository.
 Please familiarize yourself with each repository before exploring the ideas here.
 
-Contacts for prospective mentors: https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2022-Mentors
+We are not limited to the project ideas listed on this page.
+If you have your own project idea that is not listed here, let us know.
+
+Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2022-Mentors)
 
 # Fortran Package Manager ([fpm](https://github.com/fortran-lang/fpm))
 
@@ -76,6 +79,91 @@ and that would have a relatively high impact.
 
 __Mentors:__
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+
+## Preprocessor support
+
+Adding support for both built-in compiler preprocessors and external third-party preprocessors is important for fpm due to the additional flexibility they provide when building complex packages.
+In particular, the Fortran-lang [stdlib](https://github.com/fortran-lang/stdlib) project exploits the powerful [fypp](https://github.com/aradi/fypp) preprocessor for code generation and we intend for stdlib to eventually be compatible as an fpm package.
+
+This project will require:
+
+- Implementing a manifest syntax for defining preprocessor variables in a preprocessor-independent manner
+- Passing defined preprocessor variables to built-in preprocessors if necessary
+- Defining a manifest syntax for specifying a third-party preprocessor and the corresponding file suffixes
+- Modifying fpm to optionally invoke a third-party preprocessor before compiling sources
+
+Third-party preprocessors should be specified on a per-project basis, _i.e._ multiple preprocessors might be required, and fpm should be able to report useful errors for missing third-party preprocessors.
+
+__Related issues:__
+- [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ fypp)
+- [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in fpm
+
+__Mentors:__ 
+Laurence Kedward ([@lkedward](https://github.com/lkedward)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+
+## Extended Testing Support
+
+The aim of this project is it to create a manifest specification to provide defaults to executable targets in fpm projects.
+Information can be passed as environment variables, command line arguments or as runner.
+Desired features include:
+
+- Programs should have a way to find resources of which the relative position within the project source directory is known.
+- The current binary directory to access other targets within a project.
+- Default runners like `mpirun`/`cafrun` or scripts from test frameworks should be usable to launch programs.
+- A general syntax to define environment variables and command line arguments should be defined.
+
+Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as and official Fortran-lang fpm package.
+
+__Related issues:__
+- [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
+
+__Related discussions:__
+- [fpm#328](https://github.com/fortran-lang/fpm/discussions/328): Example which requires external data
+
+__Mentors:__
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
+Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
+
+## Source Code Distribution with Foreign Build Systems
+
+The aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
+Desired features include:
+
+- Allow fpm to generate source code distributions with non-fpm build systems.
+- Generated source code distribution should allow to build fpm project without fpm, git or internet access.
+- Potential third-party build systems are CMake and Meson.
+- Allow easier distribution and packaging of fpm via various packaging ecosystems.
+
+__Related issues:__
+- [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
+- [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
+
+__Mentors:__ 
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
+Laurence Kedward ([@lkedward](https://github.com/lkedward))
+
+## Standard Conformance Suite
+
+Fortran compilers' support for ISO Fortran standards generally lag the publication of the standard by
+several years or longer.  Fortran consultants Ian Chivers and Jane Sleightholme periodically publish
+a [paper](https://dl.acm.org/doi/10.1145/3432987.3432991) containing a table detailing the standard
+features supported by 10 compilers.  Gathering the tabulated data requires a considerable amount of
+effort on the part of the authors and the compiler developers.  The chosen venue for publishing the 
+table also puts it behind a paywall: access requires a subscription to ACM SIGPLAN Fortran Forum.
+The project will automate the generation of the table, make it more detailed and empower the community to contribute to
+by submitting small tests to an open-source conformance test suite.
+
+__Prior work:__
+- [fortran-compiler-tests](https://github.com/nncarlson/fortran-compiler-tests)
+- [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
+- [Defunct](https://github.com/sourceryinstitute/Defunct)
+- [Fortran Testsuite Proposal](https://github.com/j3-fortran/fortran_proposals/issues/57)
+
+__Mentors:__
+Damian Rouson ([@rouson](https://github.com/rouson)),
+Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
+Ondřej Čertík ([@certik](https://github.com/certik))
 
 ## Support for C++
 
