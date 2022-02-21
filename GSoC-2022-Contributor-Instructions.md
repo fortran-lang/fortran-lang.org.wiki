@@ -27,27 +27,13 @@
 
 ## GSoC Contributor application template
 
-**Please put this information at the top of your proposal.**
+**Please put the following information at the top of your proposal.**
 
-* Your full name
-
-* University / current enrollment
-
-* Short bio/overview of your background
-
-* How to contact you (email, GitHub username, etc.)?  This information
-  will help us associate all of your various usernames with you.
-
-  - Email
-  - GitHub username
-  - Any other user name you want us to know about
-
-Also, please use your full real name in your GSoC portal profile, so that it
-appears in the proposal list.
-
-**Include a section about yourself and your experience with programming, git, open source, or Fortran**
-
-**Your project: explain your project idea, provide details and provide a rough week by week timeline**
+* **Name**: Your full name; Please use your full real name in your GSoC portal profile, so that it appears in the proposal list.
+* **Position**: Where you work or study (university, employer, _etc._)
+* **Bio**: A short overview about yourself, your background, and your experience with programming, git, open source, or Fortran
+* **Contact**: Email, GitHub username and any other usernames you want us to know about; this information will help us associate all of your various usernames with you.
+* **Your project**: Explain your project idea, provide details and provide a rough week by week timeline.
 
 ## Patch requirement
 
