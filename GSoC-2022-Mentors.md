@@ -7,6 +7,5 @@
 * Arjen Markus ([Github](https://github.com/arjenmarkus)) ([Email](mailto:arjen.markus895@gmail.com))
 * Brad Richardson ([Github](https://github.com/everythingfunctional)) ([Email](mailto:everythingfunctional@protonmail.com))
 * Damian Rouson ([Github](https://github.com/rouson)) ([Email](mailto:damian@sourceryinstitute.org))
-* Marshall Ward ([Github](https://github.com/marshallward)) ([Email](mailto:marshall.ward@gmail.com))
 * Gagandeep Singh ([GitLab](https://gitlab.com/czgdp18071))
 * Rohit Goswami ([GitHub](https://github.com/HaoZeke))
