@@ -9,4 +9,4 @@
 * Damian Rouson ([Github](https://github.com/rouson)) ([Email](mailto:damian@sourceryinstitute.org))
 * Gagandeep Singh ([GitLab](https://gitlab.com/czgdp18071))
 * Rohit Goswami ([GitHub](https://github.com/HaoZeke))
-* Jeremie Vandenplas ([GitHub](https://github.com/jvdp1))(mailto:jeremie.vandenplas@gmail.com)
+* Jeremie Vandenplas ([GitHub](https://github.com/jvdp1))([Email](mailto:jeremie.vandenplas@gmail.com))
