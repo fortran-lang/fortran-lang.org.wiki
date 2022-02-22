@@ -171,7 +171,9 @@ Ondřej Čertík ([@certik](https://github.com/certik))
 Enabling fpm to compile C++ projects would make a whole number of projects available in the Fortran ecosystems, most importantly the LFortran compiler and its AST parser.
 This requires fpm to handle C++ headers and modules (source scanner) and being able to link Fortran and C++ correctly into executables.
 
-__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+__Mentors:__
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
+Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
 
 ## Tree shaking
 
@@ -220,7 +222,6 @@ __Discourse thread:__
 
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
-
 ## Sparse matrices
 
 Implementing a standardized API for procedures to handle (COO and CSR) sparse matrices.
@@ -233,8 +234,9 @@ __WIP implementation__:
 - [#189](https://github.com/fortran-lang/stdlib/pull/189)
 
 __Mentors:__
-Ondřej Čertík ([@certik](https://github.com/certik))
-Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+Ondřej Čertík ([@certik](https://github.com/certik)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
+Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
 
 # LFortran ([lfortran](https://gitlab.com/lfortran/lfortran))
 
