@@ -236,7 +236,8 @@ __WIP implementation__:
 __Mentors:__
 Ondřej Čertík ([@certik](https://github.com/certik)),
 Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
-Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
+Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)),
+Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
 
 # LFortran ([lfortran](https://gitlab.com/lfortran/lfortran))
 
