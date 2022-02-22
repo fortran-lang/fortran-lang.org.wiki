@@ -101,7 +101,8 @@ __Related issues:__
 
 __Mentors:__ 
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
-Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
+Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
 
 ## Extended Testing Support
 
