@@ -30,6 +30,8 @@ This project will involve:
 - Defining a manifest syntax for version compatibility matching
 - Implementing support in fpm for solving a set of version compatibility constraints
 
+*Difficulty*: intermediate, 175 hours
+
 A possible approach would be to to interface with an existing satisfiability solver such as:
 
 - [libsolv](https://github.com/openSUSE/libsolv):
@@ -40,6 +42,8 @@ __See also:__ existing options for version matching syntax:
 - [conda](https://docs.conda.io/projects/conda-build/en/latest/resources/package-spec.html#package-match-specifications)
 - [npm](https://docs.npmjs.com/about-semantic-versioning/)
 - [cargo](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)
+
+*Difficulty*: intermediate, 350 hours
 
 __Mentors:__
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
@@ -65,6 +69,8 @@ __See also:__
 - [fpm-registry](https://github.com/fortran-lang/fpm-registry): Prototype central registry
 - [fpm-search](https://github.com/urbanjost/fpm-search): fpm app for searching the registry for fpm packages
 
+*Difficulty*: intermediate, 350 hours
+
 __Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
@@ -77,6 +83,8 @@ and collaborate with package maintainers on making their package fpm-compatible.
 In this project, the contributor and mentor would research and identify a limited
 number of Fortran packages that would be feasible to make compatible with fpm,
 and that would have a relatively high impact.
+
+*Difficulty*: easy, 175 hours
 
 __Mentors:__
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
@@ -98,6 +106,8 @@ Third-party preprocessors should be specified on a per-project basis, _i.e._ mul
 __Related issues:__
 - [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ fypp)
 - [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in fpm
+
+*Difficulty*: easy, 175 hours
 
 __Mentors:__ 
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
@@ -123,6 +133,8 @@ __Related issues:__
 __Related discussions:__
 - [fpm#328](https://github.com/fortran-lang/fpm/discussions/328): Example which requires external data
 
+*Difficulty*: easy, 175 hours
+
 __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
@@ -140,6 +152,8 @@ Desired features include:
 __Related issues:__
 - [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
 - [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
+
+*Difficulty*: intermediate, 175 hours
 
 __Mentors:__ 
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
@@ -162,6 +176,8 @@ __Prior work:__
 - [Defunct](https://github.com/sourceryinstitute/Defunct)
 - [Fortran Testsuite Proposal](https://github.com/j3-fortran/fortran_proposals/issues/57)
 
+*Difficulty*: advanced, 350 hours
+
 __Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
@@ -171,6 +187,8 @@ Ondřej Čertík ([@certik](https://github.com/certik))
 
 Enabling fpm to compile C++ projects would make a whole number of projects available in the Fortran ecosystems, most importantly the LFortran compiler and its AST parser.
 This requires fpm to handle C++ headers and modules (source scanner) and being able to link Fortran and C++ correctly into executables.
+
+*Difficulty*: easy, 175 hours
 
 __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
@@ -186,6 +204,8 @@ For example, if a small fpm project uses only `optval()` from `stdlib_optval`,
 fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of `stdlib_optval`).
 While initially perhaps negligible, this problem will become more apparent as the fpm
 ecosystem grows and more large packages become fpm-compatible.
+
+*Difficulty*: intermediate, 350 hours
 
 __Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/LKedward)),
@@ -206,6 +226,8 @@ __Related issues:__
 __WIP implementation:__
 - [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
+*Difficulty*: intermediate, 350 hours
+
 __Mentors__:
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
@@ -221,6 +243,8 @@ __Related issues:__
 __Discourse thread:__
 - [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
+*Difficulty*: intermediate, 350 hours
+
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Sparse matrices
@@ -233,6 +257,8 @@ __Related issue__:
 
 __WIP implementation__:
 - [#189](https://github.com/fortran-lang/stdlib/pull/189)
+
+*Difficulty*: advanced, 350 hours
 
 __Mentors:__
 Ondřej Čertík ([@certik](https://github.com/certik)),
@@ -282,6 +308,8 @@ This project would be used to first serialize the ASR and then use it within a l
 This project would involve porting the Fortran-lang website from the current framework (Jekyll)
 to Sphinx+Myst parser for internationalization support and ease of maintenance.
 
+*Difficulty*: intermediate, 350 hours
+
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Build or embed online playground for fortran-lang.org
@@ -295,9 +323,15 @@ There are different possible approaches:
 * Embed a reduced version of an LFortran Jupyter notebook
 * Embed an existing playground like Repl.it or Compiler Explorer
 
+*Difficulty*: intermediate, 175 hours
+
 ## Get fortran-lang/minpack to be used in SciPy
 
 [fortran-lang/minpack #14](https://github.com/fortran-lang/minpack/issues/14)
 
 The participant would work with Fortran-lang and SciPy teams toward implementing
 fortran-lang/minpack in SciPy.
+
+*Difficulty*: easy, 175 hours
+
+__Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
