@@ -279,6 +279,7 @@ The project can be any one of the following,
 2. Compile with normal `lfortran` i.e., without using any extra flags - `stdlib` already compiles with `--symtab-only` mode (though `stdlib/tests` don't work as of now but other than that everything works). For compiling without any flags, the work is in progress. [This gist](https://gist.github.com/czgdp1807/a4ad276fdb42f6ebb043389427fba635) contains instructions to find out the current state. You can do something similar for `fpm` and other Fortran-lang projects. Note that, it would be good to use a specific commit of `stdlib`, `fpm` through out the project, instead of always using the `master`/`main` branches. (Recommended for 36 hours/week sized projects. For `stdlib` we will consider 18 hours/week sized projects because, `--symtab-only` mode is already working to a great extent).
 3. Adding support to LLVM backend for `stdlib` - This cannot be done without significantly making progress on second idea (i.e., the above point). So, it is recommended for 36 hours/week sized projects.
 
+*Difficulty*: intermediate, 350 hours
 
 **Mentors** - Gagandeep Singh (Gitlab - [@czgdp18071](https://gitlab.com/czgdp18071))
 
@@ -289,6 +290,16 @@ and Webassembly to allow running Fortran in the browser.
 
 - use LLVM and Emscripten to compile Fortran code to Webassembly
 - create custom Webassembly backend for LFortran and compile LFortran itself to Webassembly
+
+Relevant issues:
+
+* https://gitlab.com/lfortran/lfortran/-/issues/583
+* https://gitlab.com/lfortran/lfortran/-/merge_requests/1549
+* https://gitlab.com/lfortran/lfortran/-/merge_requests/1385
+
+*Difficulty*: intermediate, 350 hours
+
+**Mentors** - Ondřej Čertík
 
 ## Parser + ASR (for F2PY)
 Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
