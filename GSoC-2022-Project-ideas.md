@@ -316,11 +316,17 @@ Enhance the frontend parser to allow for more generic extensions and keywords. I
 
 This also involves adding nodes to the ASR itself.
 
+*Difficulty*: intermediate, 350 hours
+
 __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
 
 ## Language Server
 
 This project would be used to first serialize the ASR and then use it within a language server.
+
+*Difficulty*: intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
 # Other
 
