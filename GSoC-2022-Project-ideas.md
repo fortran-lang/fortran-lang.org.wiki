@@ -30,8 +30,6 @@ This project will involve:
 - Defining a manifest syntax for version compatibility matching
 - Implementing support in fpm for solving a set of version compatibility constraints
 
-*Difficulty*: intermediate, 175 hours
-
 A possible approach would be to to interface with an existing satisfiability solver such as:
 
 - [libsolv](https://github.com/openSUSE/libsolv):
