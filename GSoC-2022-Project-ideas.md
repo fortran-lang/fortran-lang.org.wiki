@@ -30,7 +30,7 @@ This project will involve:
 - Defining a manifest syntax for version compatibility matching
 - Implementing support in fpm for solving a set of version compatibility constraints
 
-A possible approach would be to to interface with an existing satisfiability solver such as:
+A possible approach would be to interface with an existing satisfiability solver such as:
 
 - [libsolv](https://github.com/openSUSE/libsolv):
   interface via `iso_c_binding` as a separate fpm package
@@ -41,7 +41,11 @@ __See also:__ existing options for version matching syntax:
 - [npm](https://docs.npmjs.com/about-semantic-versioning/)
 - [cargo](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ Implemented a working version constraint mechanism in fpm
+
+__Skills preferred:__ Fortran programming, experience with one or more build systems
+
+__Difficulty:__ intermediate, 350 hours
 
 __Mentors:__
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
@@ -67,7 +71,11 @@ __See also:__
 - [fpm-registry](https://github.com/fortran-lang/fpm-registry): Prototype central registry
 - [fpm-search](https://github.com/urbanjost/fpm-search): fpm app for searching the registry for fpm packages
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ Implemented a repository of fpm packages as a service 
+
+__Skills preferred:__ Fortran programming, experience using fpm and one or more package managers
+
+__Difficulty:__ intermediate, 350 hours
 
 __Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
@@ -81,8 +89,14 @@ and collaborate with package maintainers on making their package fpm-compatible.
 In this project, the contributor and mentor would research and identify a limited
 number of Fortran packages that would be feasible to make compatible with fpm,
 and that would have a relatively high impact.
+This project will focus on social aspects of open source and allow the contributor
+to build their skills around interacting with other open-source projects and communities.
 
-*Difficulty*: easy, 175 hours
+__Expected outcomes:__ Few or more large Fortran packages have been brought to the fpm ecosystem 
+
+__Skills preferred:__ Fortran programming
+
+__Difficulty:__ easy, 175 hours
 
 __Mentors:__
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
@@ -105,7 +119,11 @@ __Related issues:__
 - [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ fypp)
 - [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in fpm
 
-*Difficulty*: easy, 175 hours
+__Expected outcomes:__ fpm has a working preprocessing capability
+
+__Skills preferred:__ Fortran, C, or Python programming, experience using one or more preprocessors
+
+__Difficulty:__ easy, 175 hours
 
 __Mentors:__ 
 Laurence Kedward ([@lkedward](https://github.com/lkedward)),
@@ -114,8 +132,8 @@ Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
 
 ## Extended Testing Support
 
-The aim of this project is it to create a manifest specification to provide defaults to executable targets in fpm projects.
-Information can be passed as environment variables, command line arguments or as runner.
+The aim of this project is to create a manifest specification to provide defaults to executable targets in fpm projects.
+Information can be passed as environment variables, command-line arguments or as a runner.
 Desired features include:
 
 - Programs should have a way to find resources of which the relative position within the project source directory is known.
@@ -123,7 +141,7 @@ Desired features include:
 - Default runners like `mpirun`/`cafrun` or scripts from test frameworks should be usable to launch programs.
 - A general syntax to define environment variables and command line arguments should be defined.
 
-Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as and official Fortran-lang fpm package.
+Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as an official Fortran-lang fpm package.
 
 __Related issues:__
 - [fpm#179](https://github.com/fortran-lang/fpm/issues/179): Testing with fpm test
@@ -131,7 +149,11 @@ __Related issues:__
 __Related discussions:__
 - [fpm#328](https://github.com/fortran-lang/fpm/discussions/328): Example which requires external data
 
-*Difficulty*: easy, 175 hours
+__Expected outcomes:__ fpm has broader and deeper testing functionality
+
+__Skills preferred:__ Fortran programming and writing unit tests
+
+__Difficulty:__ easy, 175 hours
 
 __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
@@ -151,7 +173,11 @@ __Related issues:__
 - [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
 - [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
 
-*Difficulty*: intermediate, 175 hours
+__Expected outcomes:__ fpm can generate source code distributions of packages that can be build using CMake and/or Meson.
+
+__Skills preferred:__ Fortran programming, experience using one or more build systems
+
+__Difficulty:__ intermediate, 175 hours
 
 __Mentors:__ 
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
@@ -174,7 +200,12 @@ __Prior work:__
 - [Defunct](https://github.com/sourceryinstitute/Defunct)
 - [Fortran Testsuite Proposal](https://github.com/j3-fortran/fortran_proposals/issues/57)
 
-*Difficulty*: advanced, 350 hours
+__Expected outcomes:__ A comprehensive test suite that generates a report of standard conformance for any Fortran compiler.
+The suite is not expected to be 100% complete by the end of the project, but should be significant in terms of standard coverage.
+
+__Skills preferred:__ Fortran programming, experience reading and interpreting the Fortran Standard, and writing tests
+
+__Difficulty:__ advanced, 350 hours
 
 __Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
@@ -186,7 +217,11 @@ Ondřej Čertík ([@certik](https://github.com/certik))
 Enabling fpm to compile C++ projects would make a whole number of projects available in the Fortran ecosystems, most importantly the LFortran compiler and its AST parser.
 This requires fpm to handle C++ headers and modules (source scanner) and being able to link Fortran and C++ correctly into executables.
 
-*Difficulty*: easy, 175 hours
+__Expected outcomes:__ fpm integrates with a C++ compiler and successfully builds a C++ package.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ easy, 175 hours
 
 __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
@@ -203,7 +238,11 @@ fpm should only need to build `stdlib_optval` and `stdlib_kinds` (dependency of 
 While initially perhaps negligible, this problem will become more apparent as the fpm
 ecosystem grows and more large packages become fpm-compatible.
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ fpm successfully builds subsections of package dependencies.
+
+__Skills preferred:__ Fortran programming
+
+__Difficulty:__ intermediate, 350 hours
 
 __Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/LKedward)),
@@ -224,7 +263,11 @@ __Related issues:__
 __WIP implementation:__
 - [stdlib_os](https://github.com/MarDiehl/stdlib_os)
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ Implemented an stdlib module that provides cross-platform file-system utilities
+
+__Skills preferred:__ Fortran and C programming, experience using Linux, macOS, and Windows
+
+__Difficulty:__ intermediate, 350 hours
 
 __Mentors__:
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
