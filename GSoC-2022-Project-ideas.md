@@ -301,6 +301,16 @@ Relevant issues:
 
 **Mentors** - Ondřej Čertík
 
+## Compiling SciPy with LFortran
+
+Compile all Fortran files in SciPy with LFortran. This project involves making improvements to the fixed form parser in LFortran if needed and then mainly implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
+
+Being able to compile SciPy with LFortran would make a huge impact on both LFortran and SciPy.
+
+*Difficulty*: intermediate, 350 hours
+
+**Mentors** - Ondřej Čertík
+
 ## Parser + ASR (for F2PY)
 Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
 
