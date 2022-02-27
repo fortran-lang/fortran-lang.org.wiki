@@ -139,7 +139,7 @@ Desired features include:
 - Programs should have a way to find resources of which the relative position within the project source directory is known.
 - The current binary directory to access other targets within a project.
 - Default runners like `mpirun`/`cafrun` or scripts from test frameworks should be usable to launch programs.
-- A general syntax to define environment variables and command line arguments should be defined.
+- A general syntax to define environment variables and command-line arguments should be defined.
 
 Some features should be implemented directly in fpm, while more elaborated functionality could be implemented in a separate fpm package as an official Fortran-lang fpm package.
 
@@ -291,7 +291,7 @@ __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 ## Sparse matrices
 
 Implementing a standardized API for procedures to handle (COO and CSR) sparse matrices.
-Both non-OO low level API and OO API should be implemented.
+Both non-OO low-level API and OO API should be implemented.
 
 __Related issue__:
 - [#38](https://github.com/fortran-lang/stdlib/issues/38)
@@ -299,11 +299,14 @@ __Related issue__:
 __WIP implementation__:
 - [#189](https://github.com/fortran-lang/stdlib/pull/189)
 
-*Difficulty*: advanced, 350 hours
+__Expected outcomes:__ Implemented sparse matrix functionality in the `stdlib_linalg` module
+
+__Skills preferred:__ Fortran programming, understanding of linear algebra
+
+__Difficulty:__ advanced, 350 hours
 
 __Mentors:__
 Ondřej Čertík ([@certik](https://github.com/certik)),
-Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
 Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)),
 Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
 
@@ -320,7 +323,11 @@ The project can be any one of the following,
 2. Compile with normal `lfortran` i.e., without using any extra flags - `stdlib` already compiles with `--symtab-only` mode (though `stdlib/tests` don't work as of now but other than that everything works). For compiling without any flags, the work is in progress. [This gist](https://gist.github.com/czgdp1807/a4ad276fdb42f6ebb043389427fba635) contains instructions to find out the current state. You can do something similar for `fpm` and other Fortran-lang projects. Note that, it would be good to use a specific commit of `stdlib`, `fpm` through out the project, instead of always using the `master`/`main` branches. (Recommended for 36 hours/week sized projects. For `stdlib` we will consider 18 hours/week sized projects because, `--symtab-only` mode is already working to a great extent).
 3. Adding support to LLVM backend for `stdlib` - This cannot be done without significantly making progress on second idea (i.e., the above point). So, it is recommended for 36 hours/week sized projects.
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ LFortran can build stdlib and fpm.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Gagandeep Singh (Gitlab - [@czgdp18071](https://gitlab.com/czgdp18071))
 
@@ -338,7 +345,11 @@ Relevant issues:
 * https://gitlab.com/lfortran/lfortran/-/merge_requests/1549
 * https://gitlab.com/lfortran/lfortran/-/merge_requests/1385
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ LFortran can compile Fortran code, as well as bootstrap itself, to Weabassembly.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Ondřej Čertík
 
@@ -348,7 +359,11 @@ Compile all Fortran files in SciPy with LFortran. This project involves making i
 
 Being able to compile SciPy with LFortran would make a huge impact on both LFortran and SciPy.
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ LFortran can compile all Fortran code in SciPy.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Ondřej Čertík
 
@@ -359,13 +374,21 @@ This also involves adding nodes to the ASR itself.
 
 *Difficulty*: intermediate, 350 hours
 
+__Expected outcomes:__ LFortran's ASR is improved such that it can parse the `pyf` format consumed by F2PY.
+
+__Skills preferred:__ Fortran and C++ programming
+
 __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
 
 ## Language Server
 
 This project would be used to first serialize the ASR and then use it within a language server.
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ LFortran can be used as a Fortran language server that can be used in other software such as source code editors and IDEs.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
 
 __Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
@@ -376,7 +399,11 @@ __Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 This project would involve porting the Fortran-lang website from the current framework (Jekyll)
 to Sphinx+Myst parser for internationalization support and ease of maintenance.
 
-*Difficulty*: intermediate, 350 hours
+__Expected outcomes:__ fortran-lang.org website and its content is completely ported to Sphinx and provides internationalization support.
+
+__Skills preferred:__ Experience using Sphinx or other docs generators, CSS
+
+__Difficulty__: intermediate, 350 hours
 
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
@@ -391,7 +418,13 @@ There are different possible approaches:
 * Embed a reduced version of an LFortran Jupyter notebook
 * Embed an existing playground like Repl.it or Compiler Explorer
 
-*Difficulty*: intermediate, 175 hours
+__Expected outcomes:__ fortran-lang.org landing page has a working interactive playground.
+
+__Skills preferred:__ HTML, CSS, JavaScript
+
+__Difficulty:__ intermediate, 175 hours
+
+__Mentors:__ Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Get fortran-lang/minpack to be used in SciPy
 
@@ -400,6 +433,10 @@ There are different possible approaches:
 The participant would work with Fortran-lang and SciPy teams toward implementing
 fortran-lang/minpack in SciPy.
 
-*Difficulty*: easy, 175 hours
+__Expected outcomes:__ fortran-lang/minpack is incorporated into SciPy.
+
+__Skills preferred:__ Fortran-C interop, Python
+
+__Difficulty:__ easy, 175 hours
 
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
