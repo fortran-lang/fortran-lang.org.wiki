@@ -15,7 +15,7 @@
     * [Fortran Standard Library (stdlib)](https://github.com/fortran-lang/stdlib)
     * [Fortran Package Manager (fpm)](https://github.com/fortran-lang/fpm)
     * [Fortran website](https://github.com/fortran-lang/fortran-lang.org)
-    * [LFortran](https://lfortran.org/) (https://gitlab.com/lfortran/lfortran/-/wikis/GSoC-2022-Ideas)
+    * [LFortran](https://lfortran.org/) (https://gitlab.com/lfortran/lfortran/-/wikis/GSoC%202022%20Student%20Instructions)
     * [fftpack](https://github.com/fortran-lang/fftpack)
     * [minpack](https://github.com/fortran-lang/minpack)
 
