@@ -408,7 +408,10 @@ __Difficulty:__ intermediate, 350 hours
 
 __Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
-# Coarray Fortran Framework of Efficient Interfaces to Network Environments ([Caffeine](https://github.com/berkeleylab/caffeine))
+# Other
+
+## Coarray Fortran Framework of Efficient Interfaces to Network Environments ([Caffeine](https://github.com/berkeleylab/caffeine))
+
 This project would add support for grouping images (parallel processes) into teams that allow submodes to execute independently.
 Caffeine 0.1.0 uses the [GASNet-EX](https://go.lbl.gov/gasnet) networking middleware software as a back end for supporting most of the non-coarray parallel features of Fortran 2018 except for the intrinsic derived `team_type` and related features.
 Work is underway to support the coarray features that most applications will need for expressing custom parallel algorithms.
@@ -421,8 +424,6 @@ __Skills preferred:__ Fortran and C programming
 __Difficulty:__ intermediate, 175 hours
 
 __Mentors:__ Damian Rouson ([@rouson](https://github.com/rouson))
-
-# Other
 
 ## Port fortran-lang.org to Sphinx
 
