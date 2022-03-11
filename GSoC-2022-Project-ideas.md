@@ -248,6 +248,22 @@ __Mentors:__
 Laurence Kedward ([@lkedward](https://github.com/LKedward)),
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
+## Parallel builds
+Currently, `fpm` builds Fortran packages serially: one file at a time.
+Because `fpm` is written in Fortran, however, independent branches of the file dependency tree could be built parallel using Fortran's native parallel programming features, which are usually referred to as [Coarray Fortran](https://www.youtube.com/watch?v=01-ez4v4YPc).
+The International Fortran Conference 2021 keynote address presented a [mock demonstration](https://www.youtube.com/watch?v=ZTidOSH3Ank&t=1460s) how the use of the Framework for Extensible Asynchronous Task Scheduling ([FEATS](https://github.com/sourceryinstitute/feats)) could be applied to parallelize the `fpm` build process based on traversing a dependency tree encapsulated in a Directed Acyclic Graph ([DAG](https://github.com/sourceryinstitute/dag)) bobject.
+
+__Expected outcomes:__ `fpm` successfully executes packages build processes in parallel
+
+__Skills preferred:__ Fortran programming and parallel programming
+
+__Difficulty:__ advanced, 350 hours
+
+__Mentors:__
+Damian Rouson [@rouson](https://github.com/rouson)
+Brad Richardson [@everythingfunctional](https://github.com/everythingfunctional)
+
+
 # Fortran Standard Library ([stdlib](https://github.com/fortran-lang/stdlib))
 
 ## OS integration: File system
