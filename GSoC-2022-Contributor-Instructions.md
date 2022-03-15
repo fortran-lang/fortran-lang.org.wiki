@@ -35,6 +35,12 @@
 * **Contact**: Email, GitHub username and any other usernames you want us to know about; this information will help us associate all of your various usernames with you.
 * **Your project**: Explain your project idea, provide details and provide a rough week by week timeline.
 
+**Previous years' applications for different projects are listed below**
+
+**LFortran**
+
+* Gagandeep Singh - [Supporting Arrays and Allocatables in LFortran](https://drive.google.com/file/d/16ITm78vAmUEFs1sHvKkW9nnRuLegLTLr/view?usp=sharing).
+
 ## Patch requirement
 
 Submit at least one pull request into any of the following repositories:
