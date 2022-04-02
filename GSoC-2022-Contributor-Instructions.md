@@ -39,7 +39,7 @@
 
 **LFortran**
 
-* Gagandeep Singh - [Supporting Arrays and Allocatables in LFortran](https://drive.google.com/file/d/16ITm78vAmUEFs1sHvKkW9nnRuLegLTLr/view?usp=sharing).
+* Gagandeep Singh - [Supporting Arrays and Allocatables in LFortran](https://drive.google.com/file/d/16ITm78vAmUEFs1sHvKkW9nnRuLegLTLr/view?usp=sharing). LaTeX source code - https://github.com/czgdp1807/GSoC2021ProposalSource
 
 ## Patch requirement
 
